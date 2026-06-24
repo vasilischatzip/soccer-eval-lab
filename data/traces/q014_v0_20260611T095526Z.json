@@ -1,0 +1,67 @@
+{
+  "trace_id": "q014_v0_20260611T095526Z",
+  "query_id": "q014",
+  "query_text": "How many goals did Thierry Henry score against Chelsea?",
+  "system_version": "v0",
+  "timestamp": "20260611T095526Z",
+  "retrieved_passages": [
+    {
+      "chunk_id": "statsbomb_3749631_goals_and_scoring",
+      "source_type": "statsbomb",
+      "match_id": "3749631",
+      "text": "Goals — Arsenal 2, Southampton 0 (2004-02-10, Premier League 2003-04). 1st goal, 30th minute: Thierry Henry (Arsenal) finished with a left foot, xG 0.15. Assisted by Robert Pirès. 2nd goal, 92nd minute: Thierry Henry (Arsenal) finished with a right foot, xG 0.26.",
+      "bm25_score": 9.675807853460064,
+      "dense_score": 0.7073700428009033,
+      "rrf_score": 0.032266458495966696,
+      "rank": 1
+    },
+    {
+      "chunk_id": "statsbomb_3749133_goals_and_scoring",
+      "source_type": "statsbomb",
+      "match_id": "3749133",
+      "text": "Goals — Aston Villa 0, Arsenal 2 (2004-01-18, Premier League 2003-04). 1st goal, 28th minute: Thierry Henry (Arsenal) finished with a right foot (from free kick), xG 0.09. 2nd goal, 52nd minute: Thierry Henry (Arsenal) finished with a right foot (from other), xG 0.78.",
+      "bm25_score": 9.50970747878226,
+      "dense_score": 0.6795498728752136,
+      "rrf_score": 0.031754032258064516,
+      "rank": 2
+    },
+    {
+      "chunk_id": "statsbomb_3749296_goals_and_scoring",
+      "source_type": "statsbomb",
+      "match_id": "3749296",
+      "text": "Goals — Arsenal 1, Portsmouth 1 (2003-09-13, Premier League 2003-04). 1st goal, 25th minute: Teddy Sheringham (Portsmouth) headed home, xG 0.62. Assisted by Steve Stone. 2nd goal, 38th minute: Thierry Henry (Arsenal) finished with a right foot (from other), xG 0.78.",
+      "bm25_score": 7.761861212112627,
+      "dense_score": 0.6773319244384766,
+      "rrf_score": 0.030158730158730156,
+      "rank": 3
+    },
+    {
+      "chunk_id": "statsbomb_3749453_goals_and_scoring",
+      "source_type": "statsbomb",
+      "match_id": "3749453",
+      "text": "Goals — Arsenal 5, Leeds United 0 (2004-04-16, Premier League 2003-04). 1st goal, 5th minute: Robert Pirès (Arsenal) finished with a right foot (from free kick), xG 0.11. Assisted by Dennis Bergkamp. 2nd goal, 26th minute: Thierry Henry (Arsenal) finished with a left foot (from throw in), xG 0.52. Assisted by Gilberto Aparecido da Silva. 3rd goal, 32nd minute: Thierry Henry (Arsenal) finished with a right foot lob (from other), xG 0.78. 4th goal, 49th minute: Thierry Henry (Arsenal) finished with a right foot (from counter), xG 0.21. Assisted by Gilberto Aparecido da Silva. 5th goal, 66th minute: Thierry Henry (Arsenal) finished with a right foot, xG 0.45. Assisted by Robert Pirès.",
+      "bm25_score": 8.008324039284169,
+      "dense_score": 0.6438405513763428,
+      "rrf_score": 0.028850145288501453,
+      "rank": 4
+    },
+    {
+      "chunk_id": "statsbomb_3749522_goals_and_scoring",
+      "source_type": "statsbomb",
+      "match_id": "3749522",
+      "text": "Goals — Arsenal 3, Wolverhampton Wanderers 0 (2003-12-26, Premier League 2003-04). 1st goal, 12th minute: own goal by Jody Craddock (Wolverhampton Wanderers) (from corner), credited to Arsenal. 2nd goal, 19th minute: Thierry Henry (Arsenal) finished with a right foot, xG 0.21. Assisted by Patrick Vieira. 3rd goal, 88th minute: Thierry Henry (Arsenal) finished with a left foot (from counter), xG 0.11. Assisted by Eduardo César Daude Gaspar.",
+      "bm25_score": 7.947895721082787,
+      "dense_score": 0.6486201882362366,
+      "rrf_score": 0.028594771241830064,
+      "rank": 5
+    }
+  ],
+  "retrieval_k": 5,
+  "prompt_text": "Passages:\n\n[Source 1] (statsbomb)\nGoals — Arsenal 2, Southampton 0 (2004-02-10, Premier League 2003-04). 1st goal, 30th minute: Thierry Henry (Arsenal) finished with a left foot, xG 0.15. Assisted by Robert Pirès. 2nd goal, 92nd minute: Thierry Henry (Arsenal) finished with a right foot, xG 0.26.\n\n[Source 2] (statsbomb)\nGoals — Aston Villa 0, Arsenal 2 (2004-01-18, Premier League 2003-04). 1st goal, 28th minute: Thierry Henry (Arsenal) finished with a right foot (from free kick), xG 0.09. 2nd goal, 52nd minute: Thierry Henry (Arsenal) finished with a right foot (from other), xG 0.78.\n\n[Source 3] (statsbomb)\nGoals — Arsenal 1, Portsmouth 1 (2003-09-13, Premier League 2003-04). 1st goal, 25th minute: Teddy Sheringham (Portsmouth) headed home, xG 0.62. Assisted by Steve Stone. 2nd goal, 38th minute: Thierry Henry (Arsenal) finished with a right foot (from other), xG 0.78.\n\n[Source 4] (statsbomb)\nGoals — Arsenal 5, Leeds United 0 (2004-04-16, Premier League 2003-04). 1st goal, 5th minute: Robert Pirès (Arsenal) finished with a right foot (from free kick), xG 0.11. Assisted by Dennis Bergkamp. 2nd goal, 26th minute: Thierry Henry (Arsenal) finished with a left foot (from throw in), xG 0.52. Assisted by Gilberto Aparecido da Silva. 3rd goal, 32nd minute: Thierry Henry (Arsenal) finished with a right foot lob (from other), xG 0.78. 4th goal, 49th minute: Thierry Henry (Arsenal) finished with a right foot (from counter), xG 0.21. Assisted by Gilberto Aparecido da Silva. 5th goal, 66th minute: Thierry Henry (Arsenal) finished with a right foot, xG 0.45. Assisted by Robert Pirès.\n\n[Source 5] (statsbomb)\nGoals — Arsenal 3, Wolverhampton Wanderers 0 (2003-12-26, Premier League 2003-04). 1st goal, 12th minute: own goal by Jody Craddock (Wolverhampton Wanderers) (from corner), credited to Arsenal. 2nd goal, 19th minute: Thierry Henry (Arsenal) finished with a right foot, xG 0.21. Assisted by Patrick Vieira. 3rd goal, 88th minute: Thierry Henry (Arsenal) finished with a left foot (from counter), xG 0.11. Assisted by Eduardo César Daude Gaspar.\n\nQuestion: How many goals did Thierry Henry score against Chelsea?",
+  "response_text": "The passages provided do not contain any information about Arsenal matches against Chelsea during the 2003-04 Premier League season. Therefore, I cannot answer how many goals Thierry Henry scored against Chelsea based solely on the available sources.",
+  "model": "claude-sonnet-4-6",
+  "input_tokens": 876,
+  "output_tokens": 50,
+  "latency_ms": 2104.8367023468018,
+  "error": null
+}

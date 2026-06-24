@@ -1,0 +1,67 @@
+{
+  "trace_id": "q013_v0_20260611T095522Z",
+  "query_id": "q013",
+  "query_text": "How many of Arsenal's goals were headed goals from set pieces?",
+  "system_version": "v0",
+  "timestamp": "20260611T095522Z",
+  "retrieved_passages": [
+    {
+      "chunk_id": "statsbomb_3749462_goals_and_scoring",
+      "source_type": "statsbomb",
+      "match_id": "3749462",
+      "text": "Goals — Arsenal 0, Birmingham City 0 (2004-05-01, Premier League 2003-04). The match finished goalless; no goals were scored by either side.",
+      "bm25_score": 13.112266037522057,
+      "dense_score": 0.6366186141967773,
+      "rrf_score": 0.03125763125763126,
+      "rank": 1
+    },
+    {
+      "chunk_id": "statsbomb_3749296_goals_and_scoring",
+      "source_type": "statsbomb",
+      "match_id": "3749296",
+      "text": "Goals — Arsenal 1, Portsmouth 1 (2003-09-13, Premier League 2003-04). 1st goal, 25th minute: Teddy Sheringham (Portsmouth) headed home, xG 0.62. Assisted by Steve Stone. 2nd goal, 38th minute: Thierry Henry (Arsenal) finished with a right foot (from other), xG 0.78.",
+      "bm25_score": 10.565116342276214,
+      "dense_score": 0.6511962413787842,
+      "rrf_score": 0.030621785881252923,
+      "rank": 2
+    },
+    {
+      "chunk_id": "statsbomb_3749431_goals_and_scoring",
+      "source_type": "statsbomb",
+      "match_id": "3749431",
+      "text": "Goals — Newcastle United 0, Arsenal 0 (2004-04-11, Premier League 2003-04). The match finished goalless; no goals were scored by either side.",
+      "bm25_score": 13.112266037522057,
+      "dense_score": 0.619242787361145,
+      "rrf_score": 0.029910714285714284,
+      "rank": 3
+    },
+    {
+      "chunk_id": "statsbomb_3749192_goals_and_scoring",
+      "source_type": "statsbomb",
+      "match_id": "3749192",
+      "text": "Goals — Arsenal 0, Fulham 0 (2003-11-30, Premier League 2003-04). The match finished goalless; no goals were scored by either side.",
+      "bm25_score": 13.24695680570471,
+      "dense_score": 0.611215353012085,
+      "rrf_score": 0.029551337359792925,
+      "rank": 4
+    },
+    {
+      "chunk_id": "guardian_football_2004_apr_26_match_tottenhamhotspur_013",
+      "source_type": "guardian_report",
+      "match_id": "3749068",
+      "text": "No one else in England quite devises goals like Arsenal's second here. In the 35th minute, with Robert Pires as instigator, they were sweeping comfortable passes in midfield before Bergkamp snapped the move into ruthlessness with a ball beyond Stephen Kelly for Vieira to place the cut-back that Pires steered expertly into the corner of the net.",
+      "bm25_score": 9.705871304383137,
+      "dense_score": 0.634827196598053,
+      "rrf_score": 0.028850145288501453,
+      "rank": 5
+    }
+  ],
+  "retrieval_k": 5,
+  "prompt_text": "Passages:\n\n[Source 1] (statsbomb)\nGoals — Arsenal 0, Birmingham City 0 (2004-05-01, Premier League 2003-04). The match finished goalless; no goals were scored by either side.\n\n[Source 2] (statsbomb)\nGoals — Arsenal 1, Portsmouth 1 (2003-09-13, Premier League 2003-04). 1st goal, 25th minute: Teddy Sheringham (Portsmouth) headed home, xG 0.62. Assisted by Steve Stone. 2nd goal, 38th minute: Thierry Henry (Arsenal) finished with a right foot (from other), xG 0.78.\n\n[Source 3] (statsbomb)\nGoals — Newcastle United 0, Arsenal 0 (2004-04-11, Premier League 2003-04). The match finished goalless; no goals were scored by either side.\n\n[Source 4] (statsbomb)\nGoals — Arsenal 0, Fulham 0 (2003-11-30, Premier League 2003-04). The match finished goalless; no goals were scored by either side.\n\n[Source 5] (guardian_report)\nNo one else in England quite devises goals like Arsenal's second here. In the 35th minute, with Robert Pires as instigator, they were sweeping comfortable passes in midfield before Bergkamp snapped the move into ruthlessness with a ball beyond Stephen Kelly for Vieira to place the cut-back that Pires steered expertly into the corner of the net.\n\nQuestion: How many of Arsenal's goals were headed goals from set pieces?",
+  "response_text": "Based on the passages provided, I can only identify one goal with clear heading detail: Teddy Sheringham's headed goal in [Source 2] — but that was scored by **Portsmouth**, not Arsenal.\n\nThe passages do not contain sufficient information to determine how many of Arsenal's goals across the 2003-04 season were headed goals from set pieces. The goal descriptions available are very limited, and none of the Arsenal goals mentioned (Thierry Henry's right-foot finish in [Source 2] and Pires's finish in [Source 5]) are headed set-piece goals.",
+  "model": "claude-sonnet-4-6",
+  "input_tokens": 506,
+  "output_tokens": 129,
+  "latency_ms": 3811.707019805908,
+  "error": null
+}

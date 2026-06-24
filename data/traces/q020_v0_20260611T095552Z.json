@@ -1,0 +1,67 @@
+{
+  "trace_id": "q020_v0_20260611T095552Z",
+  "query_id": "q020",
+  "query_text": "In which match and at what minute did Arsène Wenger make his earliest substitution of the season?",
+  "system_version": "v0",
+  "timestamp": "20260611T095552Z",
+  "retrieved_passages": [
+    {
+      "chunk_id": "guardian_football_2004_may_17_newsstory_sport5_003",
+      "source_type": "guardian_report",
+      "match_id": null,
+      "text": "Wenger said that at the start of this season he had \"never expected\" his team to be capable of such a feat, which they completed with a 2-1 defeat of Leicester City on Saturday - which was also the last Premiership match for the referee Paul Durkin.",
+      "bm25_score": 15.490149320726784,
+      "dense_score": 0.6254022121429443,
+      "rrf_score": 0.03021353930031804,
+      "rank": 1
+    },
+    {
+      "chunk_id": "wikipedia_fa_premier_league_031",
+      "source_type": "wikipedia",
+      "match_id": null,
+      "text": "Arsène Wenger won the Premier League Manager of the Year award. His team won 26 games, losing none and drawing 12 scoring 73 goals, conceding 26.",
+      "bm25_score": 11.707342326456594,
+      "dense_score": 0.6347729563713074,
+      "rrf_score": 0.027912386121341344,
+      "rank": 2
+    },
+    {
+      "chunk_id": "guardian_football_2004_jan_11_match_sport3_002",
+      "source_type": "guardian_report",
+      "match_id": "3749153",
+      "text": "Arsène Wenger reflected on 'one of the best displays of the season'. The only downside was an untimely injury to Jérémie Aliadière. In his first Premiership start at Highbury, the rakish striker put in a sparky appearance, to ensure he would have played a major role over the next few weeks. But the 20-year-old suffered medial ligament damage to the knee just before half-time.",
+      "bm25_score": 11.240943454612195,
+      "dense_score": 0.6658022403717041,
+      "rrf_score": 0.0277569392348087,
+      "rank": 3
+    },
+    {
+      "chunk_id": "bbc_sport2_hi_football_teams_a_arsenal_3296599_013",
+      "source_type": "bbc_report",
+      "match_id": null,
+      "text": "Wenger was upset at the way his side let in a late goal.",
+      "bm25_score": 10.881249249352578,
+      "dense_score": 0.6538764238357544,
+      "rrf_score": 0.025677830940988834,
+      "rank": 4
+    },
+    {
+      "chunk_id": "bbc_sport2_hi_football_teams_a_arsenal_3650757_000",
+      "source_type": "bbc_report",
+      "match_id": null,
+      "text": "Arsene Wenger paid tribute to his Arsenal side after they sealed the Premiership title at Tottenham.",
+      "bm25_score": 9.560376396184527,
+      "dense_score": 0.6662584543228149,
+      "rrf_score": 0.02459016393442623,
+      "rank": 5
+    }
+  ],
+  "retrieval_k": 5,
+  "prompt_text": "Passages:\n\n[Source 1] (guardian_report)\nWenger said that at the start of this season he had \"never expected\" his team to be capable of such a feat, which they completed with a 2-1 defeat of Leicester City on Saturday - which was also the last Premiership match for the referee Paul Durkin.\n\n[Source 2] (wikipedia)\nArsène Wenger won the Premier League Manager of the Year award. His team won 26 games, losing none and drawing 12 scoring 73 goals, conceding 26.\n\n[Source 3] (guardian_report)\nArsène Wenger reflected on 'one of the best displays of the season'. The only downside was an untimely injury to Jérémie Aliadière. In his first Premiership start at Highbury, the rakish striker put in a sparky appearance, to ensure he would have played a major role over the next few weeks. But the 20-year-old suffered medial ligament damage to the knee just before half-time.\n\n[Source 4] (bbc_report)\nWenger was upset at the way his side let in a late goal.\n\n[Source 5] (bbc_report)\nArsene Wenger paid tribute to his Arsenal side after they sealed the Premiership title at Tottenham.\n\nQuestion: In which match and at what minute did Arsène Wenger make his earliest substitution of the season?",
+  "response_text": "The passages provided do not contain any information about substitutions made by Arsène Wenger during the 2003-04 season, let alone details about the timing of specific substitutions or which was the earliest. I cannot answer this question based on the available sources.",
+  "model": "claude-sonnet-4-6",
+  "input_tokens": 458,
+  "output_tokens": 59,
+  "latency_ms": 2224.2019176483154,
+  "error": null
+}

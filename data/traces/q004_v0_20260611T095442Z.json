@@ -1,0 +1,67 @@
+{
+  "trace_id": "q004_v0_20260611T095442Z",
+  "query_id": "q004",
+  "query_text": "How many ball recoveries did Arsenal make in the opponent's half per match?",
+  "system_version": "v0",
+  "timestamp": "20260611T095442Z",
+  "retrieved_passages": [
+    {
+      "chunk_id": "statsbomb_3749296_possession_and_pressing",
+      "source_type": "statsbomb",
+      "match_id": "3749296",
+      "text": "Possession and pressing — Arsenal 1, Portsmouth 1 (2003-09-13, Premier League 2003-04). Arsenal attempted 511 passes (396 completed, 77% accuracy) for 60% possession share. Portsmouth attempted 345 passes (220 completed, 64% accuracy) for 40% possession share. Pressing intensity: Arsenal applied pressure on 165 occasions and recovered the ball 61 times; Portsmouth applied pressure on 211 occasions and recovered the ball 54 times.",
+      "bm25_score": 5.8395584881379685,
+      "dense_score": 0.6342768669128418,
+      "rrf_score": 0.02191830450140386,
+      "rank": 1
+    },
+    {
+      "chunk_id": "statsbomb_3749153_possession_and_pressing",
+      "source_type": "statsbomb",
+      "match_id": "3749153",
+      "text": "Possession and pressing — Arsenal 4, Middlesbrough 1 (2004-01-10, Premier League 2003-04). Arsenal attempted 577 passes (470 completed, 81% accuracy) for 61% possession share. Middlesbrough attempted 368 passes (263 completed, 71% accuracy) for 39% possession share. Pressing intensity: Arsenal applied pressure on 134 occasions and recovered the ball 75 times; Middlesbrough applied pressure on 218 occasions and recovered the ball 52 times.",
+      "bm25_score": 5.8395584881379685,
+      "dense_score": 0.6318639516830444,
+      "rrf_score": 0.02153443766346992,
+      "rank": 2
+    },
+    {
+      "chunk_id": "statsbomb_3749192_possession_and_pressing",
+      "source_type": "statsbomb",
+      "match_id": "3749192",
+      "text": "Possession and pressing — Arsenal 0, Fulham 0 (2003-11-30, Premier League 2003-04). Arsenal attempted 632 passes (514 completed, 81% accuracy) for 61% possession share. Fulham attempted 401 passes (281 completed, 70% accuracy) for 39% possession share. Pressing intensity: Arsenal applied pressure on 90 occasions and recovered the ball 56 times; Fulham applied pressure on 207 occasions and recovered the ball 43 times.",
+      "bm25_score": 5.8395584881379685,
+      "dense_score": 0.6271830797195435,
+      "rrf_score": 0.021339285714285713,
+      "rank": 3
+    },
+    {
+      "chunk_id": "bbc_sport1_hi_football_eng_prem_3574331_003",
+      "source_type": "bbc_report",
+      "match_id": "3749448",
+      "text": "Arsenal scored twice in a minute early in the second half through Robert Pires and an Henry wonder goal, before he completed his treble after 78 minutes.",
+      "bm25_score": 7.600615524146528,
+      "dense_score": 0.5982520580291748,
+      "rrf_score": 0.021136945155189678,
+      "rank": 4
+    },
+    {
+      "chunk_id": "statsbomb_3749079_possession_and_pressing",
+      "source_type": "statsbomb",
+      "match_id": "3749079",
+      "text": "Possession and pressing — Arsenal 2, Chelsea 1 (2003-10-18, Premier League 2003-04). Arsenal attempted 510 passes (405 completed, 79% accuracy) for 52% possession share. Chelsea attempted 479 passes (371 completed, 77% accuracy) for 48% possession share. Pressing intensity: Arsenal applied pressure on 199 occasions and recovered the ball 57 times; Chelsea applied pressure on 142 occasions and recovered the ball 58 times.",
+      "bm25_score": 5.8395584881379685,
+      "dense_score": 0.6255123615264893,
+      "rrf_score": 0.020646020646020648,
+      "rank": 5
+    }
+  ],
+  "retrieval_k": 5,
+  "prompt_text": "Passages:\n\n[Source 1] (statsbomb)\nPossession and pressing — Arsenal 1, Portsmouth 1 (2003-09-13, Premier League 2003-04). Arsenal attempted 511 passes (396 completed, 77% accuracy) for 60% possession share. Portsmouth attempted 345 passes (220 completed, 64% accuracy) for 40% possession share. Pressing intensity: Arsenal applied pressure on 165 occasions and recovered the ball 61 times; Portsmouth applied pressure on 211 occasions and recovered the ball 54 times.\n\n[Source 2] (statsbomb)\nPossession and pressing — Arsenal 4, Middlesbrough 1 (2004-01-10, Premier League 2003-04). Arsenal attempted 577 passes (470 completed, 81% accuracy) for 61% possession share. Middlesbrough attempted 368 passes (263 completed, 71% accuracy) for 39% possession share. Pressing intensity: Arsenal applied pressure on 134 occasions and recovered the ball 75 times; Middlesbrough applied pressure on 218 occasions and recovered the ball 52 times.\n\n[Source 3] (statsbomb)\nPossession and pressing — Arsenal 0, Fulham 0 (2003-11-30, Premier League 2003-04). Arsenal attempted 632 passes (514 completed, 81% accuracy) for 61% possession share. Fulham attempted 401 passes (281 completed, 70% accuracy) for 39% possession share. Pressing intensity: Arsenal applied pressure on 90 occasions and recovered the ball 56 times; Fulham applied pressure on 207 occasions and recovered the ball 43 times.\n\n[Source 4] (bbc_report)\nArsenal scored twice in a minute early in the second half through Robert Pires and an Henry wonder goal, before he completed his treble after 78 minutes.\n\n[Source 5] (statsbomb)\nPossession and pressing — Arsenal 2, Chelsea 1 (2003-10-18, Premier League 2003-04). Arsenal attempted 510 passes (405 completed, 79% accuracy) for 52% possession share. Chelsea attempted 479 passes (371 completed, 77% accuracy) for 48% possession share. Pressing intensity: Arsenal applied pressure on 199 occasions and recovered the ball 57 times; Chelsea applied pressure on 142 occasions and recovered the ball 58 times.\n\nQuestion: How many ball recoveries did Arsenal make in the opponent's half per match?",
+  "response_text": "The passages do not contain enough information to answer this question. While the sources provide data on Arsenal's overall ball recoveries across several matches [Sources 1, 2, 3, 5], none of them specify **where** those recoveries occurred — in particular, there is no breakdown distinguishing recoveries made in the **opponent's half** versus their own half. Therefore, it is not possible to calculate ball recoveries in the opponent's half per match from the available data.",
+  "model": "claude-sonnet-4-6",
+  "input_tokens": 708,
+  "output_tokens": 103,
+  "latency_ms": 3433.5901737213135,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "trace_id": "q011_v0_20260611T095514Z",
+  "query_id": "q011",
+  "query_text": "Who played more minutes during the season — Thierry Henry or Freddie Ljungberg?",
+  "system_version": "v0",
+  "timestamp": "20260611T095514Z",
+  "retrieved_passages": [
+    {
+      "chunk_id": "bbc_sport2_hi_football_eng_prem_3273199_001",
+      "source_type": "bbc_report",
+      "match_id": null,
+      "text": "Freddie Ljungberg, Dennis Bergkamp and Robert Pires scored as Arsenal extended their unbeaten run since the start of the season to 13 games - a new Premiership record.",
+      "bm25_score": 11.568587148884674,
+      "dense_score": 0.5496325492858887,
+      "rrf_score": 0.030117753623188408,
+      "rank": 1
+    },
+    {
+      "chunk_id": "bbc_sport1_hi_football_eng_prem_3663945_010",
+      "source_type": "bbc_report",
+      "match_id": "3749274",
+      "text": "Hislop repeated the heroics after 48 minutes when Freddie Ljungberg teed up Henry, but the goalkeeper dived brilliantly to his left to turn the shot on to the bar.",
+      "bm25_score": 12.435291248870527,
+      "dense_score": 0.5277746319770813,
+      "rrf_score": 0.029910714285714284,
+      "rank": 2
+    },
+    {
+      "chunk_id": "bbc_sport2_hi_football_eng_prem_3592953_005",
+      "source_type": "bbc_report",
+      "match_id": null,
+      "text": "Thierry Henry gave absolutely everything until the very last second of the game",
+      "bm25_score": 9.676706779427771,
+      "dense_score": 0.5270246267318726,
+      "rrf_score": 0.026742734890354787,
+      "rank": 3
+    },
+    {
+      "chunk_id": "guardian_football_2003_aug_25_match_sport13_004",
+      "source_type": "guardian_report",
+      "match_id": "3749358",
+      "text": "The slight decline of Arsenal from the Double season was, in part, bound up with the travails of Robert Pires and Freddie Ljungberg. After missing the 2002 World Cup because of knee surgery the Frenchman was soon back in action but that type of speedy return to the fray is deceptive.",
+      "bm25_score": 10.064370064700288,
+      "dense_score": 0.5192943811416626,
+      "rrf_score": 0.026144907723855092,
+      "rank": 4
+    },
+    {
+      "chunk_id": "guardian_football_2003_dec_11_match_arsenal_008",
+      "source_type": "guardian_report",
+      "match_id": null,
+      "text": "That breakthrough stunned Lokomotiv and there was a numbness to their play thereafter. If the Highbury crowd were restless it was purely because of their side's delay in capitalising on measured, confident play. After half an hour Dennis Bergkamp glanced a Freddie Ljungberg pass to Henry, who executed his favourite manoeuvre from the left by stepping across Dmitry Sennikov but failed to find the far corner of the net.",
+      "bm25_score": 8.12007140218048,
+      "dense_score": 0.541650652885437,
+      "rrf_score": 0.02325870646766169,
+      "rank": 5
+    }
+  ],
+  "retrieval_k": 5,
+  "prompt_text": "Passages:\n\n[Source 1] (bbc_report)\nFreddie Ljungberg, Dennis Bergkamp and Robert Pires scored as Arsenal extended their unbeaten run since the start of the season to 13 games - a new Premiership record.\n\n[Source 2] (bbc_report)\nHislop repeated the heroics after 48 minutes when Freddie Ljungberg teed up Henry, but the goalkeeper dived brilliantly to his left to turn the shot on to the bar.\n\n[Source 3] (bbc_report)\nThierry Henry gave absolutely everything until the very last second of the game\n\n[Source 4] (guardian_report)\nThe slight decline of Arsenal from the Double season was, in part, bound up with the travails of Robert Pires and Freddie Ljungberg. After missing the 2002 World Cup because of knee surgery the Frenchman was soon back in action but that type of speedy return to the fray is deceptive.\n\n[Source 5] (guardian_report)\nThat breakthrough stunned Lokomotiv and there was a numbness to their play thereafter. If the Highbury crowd were restless it was purely because of their side's delay in capitalising on measured, confident play. After half an hour Dennis Bergkamp glanced a Freddie Ljungberg pass to Henry, who executed his favourite manoeuvre from the left by stepping across Dmitry Sennikov but failed to find the far corner of the net.\n\nQuestion: Who played more minutes during the season — Thierry Henry or Freddie Ljungberg?",
+  "response_text": "The passages provided do not contain any information about total minutes played by Thierry Henry or Freddie Ljungberg across the 2003-04 season. While both players are mentioned in various match contexts [Sources 1-5], there is no statistical data regarding their respective minute tallies that would allow me to make this comparison.\n\nI cannot answer this question based solely on the information available in the passages.",
+  "model": "claude-sonnet-4-6",
+  "input_tokens": 493,
+  "output_tokens": 90,
+  "latency_ms": 3125.964879989624,
+  "error": null
+}

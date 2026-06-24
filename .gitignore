@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# Secrets — your real API keys live in .env, never committed
+.env
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Build artifacts
+build/
+dist/
+
+# Hugging Face cache (the embedding model gets cached here on first download)
+.cache/
+
+# Raw StatsBomb data — we clone this from GitHub on demand rather than
+# committing 700MB into our own repo. Anyone reproducing the project
+# re-runs the ingestion script to fetch it.
+data/corpus/statsbomb/events/*.json
+data/corpus/statsbomb/matches/*.json
+data/corpus/statsbomb/lineups/*.json
+
+# Fetched HTML reports — same logic. The ingestion script can re-fetch.
+# Commit only the cleaned/chunked artifacts in data/corpus/chunks.jsonl.
+data/corpus/wikipedia/*.md
+data/corpus/reports/bbc/*.html
+data/corpus/reports/guardian/*.html
+
+# Index artefacts — derived from corpus, rebuilt via scripts/build_index.py
+data/index/*.pkl
+data/index/*.npy

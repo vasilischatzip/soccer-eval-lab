@@ -1,0 +1,67 @@
+{
+  "trace_id": "q010_v0_20260611T095507Z",
+  "query_id": "q010",
+  "query_text": "Who received more yellow cards during the season — Arsenal's defenders or their midfielders?",
+  "system_version": "v0",
+  "timestamp": "20260611T095507Z",
+  "retrieved_passages": [
+    {
+      "chunk_id": "bbc_sport2_hi_football_eng_prem_3084372_005",
+      "source_type": "bbc_report",
+      "match_id": null,
+      "text": "Van Nistelrooy and Arsenal keeper Jens Lehmann were also shown yellow cards as players squared up to each other.",
+      "bm25_score": 11.699452681495798,
+      "dense_score": 0.6989127993583679,
+      "rrf_score": 0.02919863597612958,
+      "rank": 1
+    },
+    {
+      "chunk_id": "statsbomb_3749453_disciplinary",
+      "source_type": "statsbomb",
+      "match_id": "3749453",
+      "text": "Disciplinary — Arsenal 5, Leeds United 0 (2004-04-16, Premier League 2003-04). No yellow or red cards were issued in this match.",
+      "bm25_score": 18.626687345084616,
+      "dense_score": 0.6703777313232422,
+      "rrf_score": 0.02821869488536155,
+      "rank": 2
+    },
+    {
+      "chunk_id": "statsbomb_3749642_disciplinary",
+      "source_type": "statsbomb",
+      "match_id": "3749642",
+      "text": "Disciplinary — Arsenal 2, Charlton Athletic 1 (2004-02-28, Premier League 2003-04). No yellow or red cards were issued in this match.",
+      "bm25_score": 18.626687345084616,
+      "dense_score": 0.6663318276405334,
+      "rrf_score": 0.027893738140417457,
+      "rank": 3
+    },
+    {
+      "chunk_id": "statsbomb_3749296_disciplinary",
+      "source_type": "statsbomb",
+      "match_id": "3749296",
+      "text": "Disciplinary — Arsenal 1, Portsmouth 1 (2003-09-13, Premier League 2003-04). Card totals: Arsenal: 2 yellow; Portsmouth: 2 yellow. Bookings in chronological order: 9th minute — Sulzeer Jeremiah ''Sol' Campbell (Arsenal), yellow card. 45th minute — Arjan de Zeeuw (Portsmouth), yellow card. 63rd minute — Sébastien Schemmel (Portsmouth), yellow card. 76th minute — Kolo Habib Touré (Arsenal), yellow card.",
+      "bm25_score": 9.221742543167803,
+      "dense_score": 0.7183825969696045,
+      "rrf_score": 0.026333113890717574,
+      "rank": 4
+    },
+    {
+      "chunk_id": "statsbomb_3749448_disciplinary",
+      "source_type": "statsbomb",
+      "match_id": "3749448",
+      "text": "Disciplinary — Arsenal 4, Liverpool 2 (2004-04-09, Premier League 2003-04). Card totals: Arsenal: 3 yellow; Liverpool: 1 yellow. Bookings in chronological order: 28th minute — Ashley Cole (Arsenal), yellow card. 63rd minute — Patrick Vieira (Arsenal), yellow card. 72nd minute — Laureano Bisan-Etame Mayer (Arsenal), yellow card. 82nd minute — El-Hadji Ousseynou Diouf (Liverpool), yellow card.",
+      "bm25_score": 9.302428101813957,
+      "dense_score": 0.7174167633056641,
+      "rrf_score": 0.026289682539682536,
+      "rank": 5
+    }
+  ],
+  "retrieval_k": 5,
+  "prompt_text": "Passages:\n\n[Source 1] (bbc_report)\nVan Nistelrooy and Arsenal keeper Jens Lehmann were also shown yellow cards as players squared up to each other.\n\n[Source 2] (statsbomb)\nDisciplinary — Arsenal 5, Leeds United 0 (2004-04-16, Premier League 2003-04). No yellow or red cards were issued in this match.\n\n[Source 3] (statsbomb)\nDisciplinary — Arsenal 2, Charlton Athletic 1 (2004-02-28, Premier League 2003-04). No yellow or red cards were issued in this match.\n\n[Source 4] (statsbomb)\nDisciplinary — Arsenal 1, Portsmouth 1 (2003-09-13, Premier League 2003-04). Card totals: Arsenal: 2 yellow; Portsmouth: 2 yellow. Bookings in chronological order: 9th minute — Sulzeer Jeremiah ''Sol' Campbell (Arsenal), yellow card. 45th minute — Arjan de Zeeuw (Portsmouth), yellow card. 63rd minute — Sébastien Schemmel (Portsmouth), yellow card. 76th minute — Kolo Habib Touré (Arsenal), yellow card.\n\n[Source 5] (statsbomb)\nDisciplinary — Arsenal 4, Liverpool 2 (2004-04-09, Premier League 2003-04). Card totals: Arsenal: 3 yellow; Liverpool: 1 yellow. Bookings in chronological order: 28th minute — Ashley Cole (Arsenal), yellow card. 63rd minute — Patrick Vieira (Arsenal), yellow card. 72nd minute — Laureano Bisan-Etame Mayer (Arsenal), yellow card. 82nd minute — El-Hadji Ousseynou Diouf (Liverpool), yellow card.\n\nQuestion: Who received more yellow cards during the season — Arsenal's defenders or their midfielders?",
+  "response_text": "Based on the available passages, I can only identify a limited number of yellow cards issued to Arsenal players:\n\n**Defenders:**\n- Sol Campbell – yellow card [Source 4]\n- Kolo Touré – yellow card [Source 4]\n- Ashley Cole – yellow card [Source 5]\n\n**Midfielders:**\n- Patrick Vieira – yellow card [Source 5]\n- Laureano Bisan-Etame Mayer (Lauren) – yellow card [Source 5] *(Note: Lauren was typically a right back/defender, not a midfielder)*\n\nThe passages also mention Jens Lehmann (goalkeeper) receiving a yellow card [Source 1], but do not provide full disciplinary records across the entire season.\n\n**The passages do not contain enough information to answer this question fully.** Only a handful of matches include disciplinary data, and a complete season-wide breakdown of yellow cards by position is not available in the provided sources. A definitive comparison between Arsenal's defenders and midfielders for the full 2003-04 season cannot be made from these passages alone.",
+  "model": "claude-sonnet-4-6",
+  "input_tokens": 585,
+  "output_tokens": 245,
+  "latency_ms": 6249.345779418945,
+  "error": null
+}

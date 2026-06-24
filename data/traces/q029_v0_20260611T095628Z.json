@@ -1,0 +1,67 @@
+{
+  "trace_id": "q029_v0_20260611T095628Z",
+  "query_id": "q029",
+  "query_text": "What were Arsène Wenger's substitution patterns in Arsenal's matches against Chelsea, Manchester United, and Tottenham?",
+  "system_version": "v0",
+  "timestamp": "20260611T095628Z",
+  "retrieved_passages": [
+    {
+      "chunk_id": "guardian_football_2004_apr_05_match_arsenal_015",
+      "source_type": "guardian_report",
+      "match_id": null,
+      "text": "Arsenal were reduced to pushing men into the penalty area indiscriminately, where they battled grimily for crosses as if they were journeymen pros. Wenger's side are not much use at that kind of thing and he has never had any interest in adding a target man to his squad.",
+      "bm25_score": 7.005656303154633,
+      "dense_score": 0.6829894781112671,
+      "rrf_score": 0.02610218048702849,
+      "rank": 1
+    },
+    {
+      "chunk_id": "bbc_sport2_hi_football_eng_prem_3592953_008",
+      "source_type": "bbc_report",
+      "match_id": null,
+      "text": "Arsenal were playing their fourth game in eight days and took longer to settle, but Henry gradually brought Wenger's side into the match.",
+      "bm25_score": 8.244762869372204,
+      "dense_score": 0.6225537061691284,
+      "rrf_score": 0.025528455284552845,
+      "rank": 2
+    },
+    {
+      "chunk_id": "bbc_sport_football_18070486_010",
+      "source_type": "bbc_report",
+      "match_id": null,
+      "text": "The 19-point gap between the Gunners and the top two, Manchester City and Manchester United, will be of concern to Wenger as he prepares for next season.",
+      "bm25_score": 9.356626288958372,
+      "dense_score": 0.6060640811920166,
+      "rrf_score": 0.025362318840579712,
+      "rank": 3
+    },
+    {
+      "chunk_id": "guardian_football_2003_aug_28_match_sport_008",
+      "source_type": "guardian_report",
+      "match_id": "3749108",
+      "text": "Last night he packed his midfield and also employed a back four to nullify the width of Arsenal's attacking. Even if that scheme would never be a perfect success, it did constrain Wenger's team after their effervescent opening passage.",
+      "bm25_score": 6.471879801023111,
+      "dense_score": 0.6654740571975708,
+      "rrf_score": 0.02434759214420231,
+      "rank": 4
+    },
+    {
+      "chunk_id": "guardian_football_2003_nov_09_match_sport5_005",
+      "source_type": "guardian_report",
+      "match_id": "3749196",
+      "text": "Taricco picked up his expected booking at the start of the second half for a foul on Freddie Ljungberg, but while they kept in control of their tempers Spurs were doing a good job of limiting Arsenal's attacking opportunities. For the second time in a week Arsenal were throwing everything forward in search of a goal, and their efforts yielded so little reward against a solid defence it was a surprise Arsène Wenger waited for an hour to send on Dennis Bergkamp.",
+      "bm25_score": 9.178351469754459,
+      "dense_score": 0.5703376531600952,
+      "rrf_score": 0.021804511278195486,
+      "rank": 5
+    }
+  ],
+  "retrieval_k": 5,
+  "prompt_text": "Passages:\n\n[Source 1] (guardian_report)\nArsenal were reduced to pushing men into the penalty area indiscriminately, where they battled grimily for crosses as if they were journeymen pros. Wenger's side are not much use at that kind of thing and he has never had any interest in adding a target man to his squad.\n\n[Source 2] (bbc_report)\nArsenal were playing their fourth game in eight days and took longer to settle, but Henry gradually brought Wenger's side into the match.\n\n[Source 3] (bbc_report)\nThe 19-point gap between the Gunners and the top two, Manchester City and Manchester United, will be of concern to Wenger as he prepares for next season.\n\n[Source 4] (guardian_report)\nLast night he packed his midfield and also employed a back four to nullify the width of Arsenal's attacking. Even if that scheme would never be a perfect success, it did constrain Wenger's team after their effervescent opening passage.\n\n[Source 5] (guardian_report)\nTaricco picked up his expected booking at the start of the second half for a foul on Freddie Ljungberg, but while they kept in control of their tempers Spurs were doing a good job of limiting Arsenal's attacking opportunities. For the second time in a week Arsenal were throwing everything forward in search of a goal, and their efforts yielded so little reward against a solid defence it was a surprise Arsène Wenger waited for an hour to send on Dennis Bergkamp.\n\nQuestion: What were Arsène Wenger's substitution patterns in Arsenal's matches against Chelsea, Manchester United, and Tottenham?",
+  "response_text": "Based on the available passages, I can only provide **limited information** about Wenger's substitution patterns:\n\n**Against Tottenham**, [Source 5] notes that Wenger waited **a full hour before sending on Dennis Bergkamp** as a substitute, which the report describes as a surprise given that Arsenal were throwing everything forward in search of a goal against a solid Spurs defence.\n\nHowever, the passages **do not contain any information** about Wenger's substitution patterns in matches against **Chelsea** or **Manchester United**. I cannot provide details about those games without risking inventing facts not supported by the sources.",
+  "model": "claude-sonnet-4-6",
+  "input_tokens": 505,
+  "output_tokens": 139,
+  "latency_ms": 4252.009630203247,
+  "error": null
+}

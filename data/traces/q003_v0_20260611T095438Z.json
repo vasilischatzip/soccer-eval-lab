@@ -1,0 +1,67 @@
+{
+  "trace_id": "q003_v0_20260611T095438Z",
+  "query_id": "q003",
+  "query_text": "How many goals did Arsenal's midfielders score in matches that Arsenal won?",
+  "system_version": "v0",
+  "timestamp": "20260611T095438Z",
+  "retrieved_passages": [
+    {
+      "chunk_id": "statsbomb_3749462_goals_and_scoring",
+      "source_type": "statsbomb",
+      "match_id": "3749462",
+      "text": "Goals — Arsenal 0, Birmingham City 0 (2004-05-01, Premier League 2003-04). The match finished goalless; no goals were scored by either side.",
+      "bm25_score": 5.752646732627832,
+      "dense_score": 0.679047167301178,
+      "rrf_score": 0.025396825396825397,
+      "rank": 1
+    },
+    {
+      "chunk_id": "statsbomb_3749192_goals_and_scoring",
+      "source_type": "statsbomb",
+      "match_id": "3749192",
+      "text": "Goals — Arsenal 0, Fulham 0 (2003-11-30, Premier League 2003-04). The match finished goalless; no goals were scored by either side.",
+      "bm25_score": 5.808713956763243,
+      "dense_score": 0.6763118505477905,
+      "rrf_score": 0.025188536953242836,
+      "rank": 2
+    },
+    {
+      "chunk_id": "statsbomb_3749552_goals_and_scoring",
+      "source_type": "statsbomb",
+      "match_id": "3749552",
+      "text": "Goals — Manchester United 0, Arsenal 0 (2003-09-21, Premier League 2003-04). The match finished goalless; no goals were scored by either side.",
+      "bm25_score": 5.752646732627832,
+      "dense_score": 0.6750210523605347,
+      "rrf_score": 0.0243593353984793,
+      "rank": 3
+    },
+    {
+      "chunk_id": "statsbomb_3749431_goals_and_scoring",
+      "source_type": "statsbomb",
+      "match_id": "3749431",
+      "text": "Goals — Newcastle United 0, Arsenal 0 (2004-04-11, Premier League 2003-04). The match finished goalless; no goals were scored by either side.",
+      "bm25_score": 5.752646732627832,
+      "dense_score": 0.6525071859359741,
+      "rrf_score": 0.02227361246348588,
+      "rank": 4
+    },
+    {
+      "chunk_id": "bbc_sport2_hi_football_eng_prem_3316083_005",
+      "source_type": "bbc_report",
+      "match_id": null,
+      "text": "A similar score this time would have been a fair reflection of Arsenal's superiority.",
+      "bm25_score": 9.67637088960745,
+      "dense_score": 0.5580962896347046,
+      "rrf_score": 0.021310379408323584,
+      "rank": 5
+    }
+  ],
+  "retrieval_k": 5,
+  "prompt_text": "Passages:\n\n[Source 1] (statsbomb)\nGoals — Arsenal 0, Birmingham City 0 (2004-05-01, Premier League 2003-04). The match finished goalless; no goals were scored by either side.\n\n[Source 2] (statsbomb)\nGoals — Arsenal 0, Fulham 0 (2003-11-30, Premier League 2003-04). The match finished goalless; no goals were scored by either side.\n\n[Source 3] (statsbomb)\nGoals — Manchester United 0, Arsenal 0 (2003-09-21, Premier League 2003-04). The match finished goalless; no goals were scored by either side.\n\n[Source 4] (statsbomb)\nGoals — Newcastle United 0, Arsenal 0 (2004-04-11, Premier League 2003-04). The match finished goalless; no goals were scored by either side.\n\n[Source 5] (bbc_report)\nA similar score this time would have been a fair reflection of Arsenal's superiority.\n\nQuestion: How many goals did Arsenal's midfielders score in matches that Arsenal won?",
+  "response_text": "The passages provided only contain information about **goalless draws** (0-0 results) involving Arsenal — against Birmingham City, Fulham, Manchester United, and Newcastle United [Sources 1–4]. None of these matches were Arsenal wins, and none of the passages contain information about goalscorers or the positions of the players involved.\n\nTherefore, **the passages do not contain enough information** to answer the question about how many goals Arsenal's midfielders scored in matches that Arsenal won.",
+  "model": "claude-sonnet-4-6",
+  "input_tokens": 389,
+  "output_tokens": 106,
+  "latency_ms": 3253.5102367401123,
+  "error": null
+}

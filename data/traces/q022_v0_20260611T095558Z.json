@@ -1,0 +1,67 @@
+{
+  "trace_id": "q022_v0_20260611T095558Z",
+  "query_id": "q022",
+  "query_text": "Which starting eleven combination of Arsenal players collectively scored the most goals together during the season?",
+  "system_version": "v0",
+  "timestamp": "20260611T095558Z",
+  "retrieved_passages": [
+    {
+      "chunk_id": "bbc_sport2_hi_football_3628905_007",
+      "source_type": "bbc_report",
+      "match_id": null,
+      "text": "Arsenal had six players in the PFA's Premiership Team of the Year, which also included Vieira, Robert Pires, Sol Campbell, Lauren and Ashley Cole.",
+      "bm25_score": 14.020836551592017,
+      "dense_score": 0.6185523271560669,
+      "rrf_score": 0.029211087420042643,
+      "rank": 1
+    },
+    {
+      "chunk_id": "statsbomb_3749431_goals_and_scoring",
+      "source_type": "statsbomb",
+      "match_id": "3749431",
+      "text": "Goals — Newcastle United 0, Arsenal 0 (2004-04-11, Premier League 2003-04). The match finished goalless; no goals were scored by either side.",
+      "bm25_score": 14.575314191454883,
+      "dense_score": 0.5796857476234436,
+      "rrf_score": 0.026140526140526144,
+      "rank": 2
+    },
+    {
+      "chunk_id": "bbc_sport2_hi_football_eng_prem_3273199_001",
+      "source_type": "bbc_report",
+      "match_id": null,
+      "text": "Freddie Ljungberg, Dennis Bergkamp and Robert Pires scored as Arsenal extended their unbeaten run since the start of the season to 13 games - a new Premiership record.",
+      "bm25_score": 10.699361401970993,
+      "dense_score": 0.6324999332427979,
+      "rrf_score": 0.025562994522215457,
+      "rank": 3
+    },
+    {
+      "chunk_id": "statsbomb_3749192_goals_and_scoring",
+      "source_type": "statsbomb",
+      "match_id": "3749192",
+      "text": "Goals — Arsenal 0, Fulham 0 (2003-11-30, Premier League 2003-04). The match finished goalless; no goals were scored by either side.",
+      "bm25_score": 14.755221058600714,
+      "dense_score": 0.5674490928649902,
+      "rrf_score": 0.024970794392523366,
+      "rank": 4
+    },
+    {
+      "chunk_id": "statsbomb_3749552_goals_and_scoring",
+      "source_type": "statsbomb",
+      "match_id": "3749552",
+      "text": "Goals — Manchester United 0, Arsenal 0 (2003-09-21, Premier League 2003-04). The match finished goalless; no goals were scored by either side.",
+      "bm25_score": 14.575314191454883,
+      "dense_score": 0.5685834288597107,
+      "rrf_score": 0.02490842490842491,
+      "rank": 5
+    }
+  ],
+  "retrieval_k": 5,
+  "prompt_text": "Passages:\n\n[Source 1] (bbc_report)\nArsenal had six players in the PFA's Premiership Team of the Year, which also included Vieira, Robert Pires, Sol Campbell, Lauren and Ashley Cole.\n\n[Source 2] (statsbomb)\nGoals — Newcastle United 0, Arsenal 0 (2004-04-11, Premier League 2003-04). The match finished goalless; no goals were scored by either side.\n\n[Source 3] (bbc_report)\nFreddie Ljungberg, Dennis Bergkamp and Robert Pires scored as Arsenal extended their unbeaten run since the start of the season to 13 games - a new Premiership record.\n\n[Source 4] (statsbomb)\nGoals — Arsenal 0, Fulham 0 (2003-11-30, Premier League 2003-04). The match finished goalless; no goals were scored by either side.\n\n[Source 5] (statsbomb)\nGoals — Manchester United 0, Arsenal 0 (2003-09-21, Premier League 2003-04). The match finished goalless; no goals were scored by either side.\n\nQuestion: Which starting eleven combination of Arsenal players collectively scored the most goals together during the season?",
+  "response_text": "The passages provided do not contain sufficient information to answer this question. Determining which starting eleven combination collectively scored the most goals together would require detailed match-by-match lineup data and individual goalscoring records for every Arsenal player across all 38 Premier League matches in the 2003-04 season.\n\nThe passages only reference:\n- A goalless draw vs Newcastle [Source 2]\n- A goalless draw vs Fulham [Source 4]\n- A goalless draw vs Manchester United [Source 5]\n- Goals by Ljungberg, Bergkamp, and Pires in one specific match [Source 3]\n- Six players named in the PFA Team of the Year [Source 1]\n\nThis is far from the comprehensive lineup and goalscoring data needed to calculate which starting eleven combination collectively accumulated the most goals during the season. I cannot answer this question without inventing facts not present in the provided passages.",
+  "model": "claude-sonnet-4-6",
+  "input_tokens": 416,
+  "output_tokens": 204,
+  "latency_ms": 5018.743276596069,
+  "error": null
+}

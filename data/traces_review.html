@@ -1,0 +1,1497 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trace review — Soccer Eval Lab v0</title>
+<style>
+ body{font:15px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#f6f7f9;color:#1c2024}
+ .top{position:sticky;top:0;background:#11181c;color:#fff;padding:14px 20px;z-index:5}
+ .top h1{margin:0;font-size:17px} .top p{margin:4px 0 0;font-size:12.5px;color:#b4bcc2}
+ .controls{position:sticky;top:58px;background:#fff;border-bottom:1px solid #e3e6ea;padding:10px 20px;z-index:4;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+ .fbtn{border:1px solid #ccd2d8;background:#fff;border-radius:14px;padding:4px 11px;font-size:12.5px;cursor:pointer}
+ .fbtn.on{background:#11181c;color:#fff;border-color:#11181c}
+ #q{flex:1;min-width:180px;padding:6px 10px;border:1px solid #ccd2d8;border-radius:6px;font-size:13px}
+ #count{font-size:12.5px;color:#67727b}
+ main{max-width:920px;margin:18px auto;padding:0 16px}
+ .card{background:#fff;border:1px solid #e3e6ea;border-radius:10px;padding:16px 18px;margin-bottom:16px}
+ .chead{display:flex;gap:10px;align-items:center;border-bottom:1px solid #eef0f2;padding-bottom:8px;margin-bottom:10px}
+ .qid{font-weight:700;font-family:ui-monospace,Menlo,monospace}
+ .badge{font-size:11px;background:#e7eef6;color:#1a4d7a;border-radius:10px;padding:2px 9px;font-weight:600}
+ .toks{margin-left:auto;font-size:11.5px;color:#8a939b;font-family:ui-monospace,monospace}
+ .query{font-size:15.5px;margin-bottom:12px}
+ .seclabel{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:#8a939b;margin:12px 0 6px;font-weight:700}
+ .passage{border-left:3px solid #d6dde4;padding:6px 0 6px 12px;margin-bottom:8px}
+ .pmeta{font-size:11.5px;margin-bottom:3px}
+ .rank{font-weight:700;font-family:ui-monospace,monospace}
+ .stype{color:#1a4d7a;margin-left:6px} .scores{color:#8a939b;margin-left:8px;font-family:ui-monospace,monospace}
+ .ptext{font-size:13.5px;color:#3a424a;white-space:pre-wrap}
+ .response{background:#f0f6f0;border:1px solid #d3e6d3;border-radius:7px;padding:11px 13px;white-space:pre-wrap}
+</style></head><body>
+<div class="top"><h1>Trace review — v0 · 30 traces</h1>
+<p>Read-only digest for open coding. Source: data/traces/. Generated 2026-06-24 12:33 UTC. Your query <em>notes</em> are intentionally hidden here, so you code what the system actually did — not what you predicted.</p></div>
+<div class="controls">
+ <button class="fbtn on" onclick="filt(this,'')">all</button><button class="fbtn" onclick="filt(this,'ambiguous')">ambiguous</button><button class="fbtn" onclick="filt(this,'comparison')">comparison</button><button class="fbtn" onclick="filt(this,'factual_recall')">factual_recall</button><button class="fbtn" onclick="filt(this,'out_of_corpus')">out_of_corpus</button><button class="fbtn" onclick="filt(this,'reasoning')">reasoning</button>
+ <input id="q" placeholder="search query or response text…" oninput="search()">
+ <span id="count"></span>
+</div>
+<main id="list">
+    <article class="card" data-cat="factual_recall" data-text="which match did arsenal win by the largest margin of victory? the passages provided do not contain enough information to answer this question. while some individual match results are mentioned (such as a 4–2 win over chelsea [source 1] and a 1–1 draw against charlton athletic [source 4]), the passages do not provide a comprehensive list of scorelines from arsenal&#x27;s 2003-04 season that would allow me to determine which match featured the largest margin of victory.">
+      <header class="chead">
+        <span class="qid">q001</span>
+        <span class="badge">factual_recall</span>
+        <span class="toks">751 in · 94 out · 3136 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> Which match did Arsenal win by the largest margin of victory?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 10.01 &nbsp;·&nbsp; dense 0.655 &nbsp;·&nbsp; rrf 0.0282</span></div>
+          <div class="ptext">In the end, Wenger led the North-London club to a first undefeated season, solidifying his managerial legacy and longevity to the Arsenal fanbase as they finished the season with 26 wins, 12 draws, 0 defeats, and 90 points, winning the title with an 11-point margin over Claudio Ranieri&#x27;s Chelsea. Thierry Henry proved decisive in the critical moments, inspiring comebacks against close rivals Liverpool and Chelsea, including a hat-trick to seal a 4–2 win having been 2–1 down.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 14.08 &nbsp;·&nbsp; dense 0.617 &nbsp;·&nbsp; rrf 0.0257</span></div>
+          <div class="ptext">Arsenal&#x27;s fine was the largest handed out by the FA in English football history.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 7.45 &nbsp;·&nbsp; dense 0.683 &nbsp;·&nbsp; rrf 0.0247</span></div>
+          <div class="ptext">The following day Arsenal narrowly win their FA Cup semi-final against Sheffield United.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 10.19 &nbsp;·&nbsp; dense 0.621 &nbsp;·&nbsp; rrf 0.0246</span></div>
+          <div class="ptext">A tightly fought match against Chelsea at home was settled by a second-half error by goalkeeper Carlo Cudicini, which presented Henry with his seventh league goal in nine matches. Both teams up until that point were level on points at the top of the table and unbeaten. Wenger noted after the match that Chelsea&#x27;s bigger squad would serve them well as the season progressed, but stressed his smaller squad had stability: &quot;We have been together for years and have the comfort of knowing we have won things before. When we are challenged, we become even more united.&quot; Arsenal ended October with a 1–1 draw against Charlton Athletic. After 10 games, Arsenal garnered 24 points. The point earnt at Charlton was enough for the team to move back into first position, which had been occupied by Chelsea.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 9.38 &nbsp;·&nbsp; dense 0.635 &nbsp;·&nbsp; rrf 0.0245</span></div>
+          <div class="ptext">Arsenal remained unbeaten throughout February, winning all five matches. In a home match against Manchester City, Reyes made his first appearance for the club, coming on as a substitute in the second half. He had no part in the winning goal, a &quot;crunching, beautifully judged 25-yarder&quot; scored by Henry. Arsenal recorded an away win at Wolverhampton Wanderers on 7 February 2004, their 24th league match, which bettered a club record of games unbeaten from the start of the season (originally held by George Graham&#x27;s team of 1990–91). Wenger in his post-match press conference played down the record, and said of the unbeaten run: &quot;You need a little bit of luck and mental qualities.&quot; Henry reached a personal landmark against Southampton three days later, scoring his 100th and 101st Premier League goals. The victory moved Arsenal five points clear at the top, although they had played one more game than Manchester United.</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">The passages provided do not contain enough information to answer this question. While some individual match results are mentioned (such as a 4–2 win over Chelsea [Source 1] and a 1–1 draw against Charlton Athletic [Source 4]), the passages do not provide a comprehensive list of scorelines from Arsenal&#x27;s 2003-04 season that would allow me to determine which match featured the largest margin of victory.</div>
+    </article>
+    <article class="card" data-cat="comparison" data-text="how did arsenal&#x27;s results in the first half of the season compare to the second half? based on the available passages, i can only provide **limited information** about arsenal&#x27;s first-half season performance, and the passages do not contain sufficient detail to make a meaningful comparison between the first and second halves of the season.
+
+what the passages do tell us about the earlier part of the season includes:
+
+- arsenal extended their **unbeaten run to 13 league matches** from the start of the season, setting a **new premier league record** [source 2]
+- they won their **third straight match of november** with goals from ljungberg, bergkamp, and pires against birmingham city [source 2]
+- however, they were then held to a **goalless draw by fulham**, who became the first team to deny arsenal a goal in 46 league matches at highbury [source 2]
+- chelsea&#x27;s win over manchester united pushed arsenal down to **second place** by the end of november [source 2]
+
+the passages also reference some **defensive resilience** and moments where arsenal were **not at their best** but still managed results [sources 1 and 5], and a **2-2 draw** against united [source 3].
+
+however, the passages do **not provide comprehensive data across both halves of the season**, so a full comparison cannot be made from this information alone.">
+      <header class="chead">
+        <span class="qid">q002</span>
+        <span class="badge">comparison</span>
+        <span class="toks">763 in · 292 out · 6563 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> How did Arsenal&#x27;s results in the first half of the season compare to the second half?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 16.16 &nbsp;·&nbsp; dense 0.632 &nbsp;·&nbsp; rrf 0.0253</span></div>
+          <div class="ptext">This was almost a nostalgic scoreline for anyone who remembers how Arsenal used to win titles - the second goal arrived just three minutes from the end - and the manner of the victory was a reminder of the old maxim that championships are won by teams who can pick up points when they are not playing well.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 16.01 &nbsp;·&nbsp; dense 0.631 &nbsp;·&nbsp; rrf 0.0250</span></div>
+          <div class="ptext">Arsenal did not play another game for a fortnight because of the international football break. On the resumption of club football, they played Birmingham City away from home. As suspensions came into action and there were injuries to first-team players, Wenger was forced to reshuffle his team. Clichy was handed his full debut and Pascal Cygan made his first start of the season, partnering Campbell. Ljungberg opened the scoring for Arsenal inside four minutes; further goals by Bergkamp and Pires ensured the team won their third straight match of November. By extending their unbeaten run from the start of the season to 13 league matches, Arsenal set a new Premier League record. They were then held by Fulham to a goalless draw who became the first team to deny Arsenal from scoring in 46 league matches at Highbury. *The Guardian* correspondent David Lacey summarised Arsenal&#x27;s football on the day as &quot;strong in the string section but short on percussion&quot; and noted they reverted to the pattern of scoring a perfect goal, instead of being efficient. Chelsea&#x27;s 1–0 win over Manchester United meant Arsenal moved down to second place on the final day of November.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 17.23 &nbsp;·&nbsp; dense 0.610 &nbsp;·&nbsp; rrf 0.0248</span></div>
+          <div class="ptext">United dominate the first half but Arsenal regroup after trailing 1-0. Wenger&#x27;s men take the lead, but the game ends 2-2.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 14.14 &nbsp;·&nbsp; dense 0.666 &nbsp;·&nbsp; rrf 0.0237</span></div>
+          <div class="ptext">It was a pivotal moment in Arsenal&#x27;s season - and they responded magnificently with two goals in a minute to take the lead.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 12.99 &nbsp;·&nbsp; dense 0.712 &nbsp;·&nbsp; rrf 0.0224</span></div>
+          <div class="ptext">They were not at their vibrant imaginative best here. This was Arsenal digging in and trying to avoid the defeat at this ground that they suffered on the same weekend last year, after which their five-point lead and title challenge began to unravel. A tame first half was enlivened only when Thierry Henry skilfully dispossessed Brad Friedel in the act of punting a clearance upfield and deposited the ball in the net for a goal that had to be disallowed. No physical contact whatsoever had taken place and Henry&#x27;s opportunism would have made a pickpocket proud, but Alan Wiley had no choice but to award a free-kick for a foul under the boring rule that unless the ball touches the floor it is deemed to be in the goalkeeper&#x27;s possession.</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">Based on the available passages, I can only provide **limited information** about Arsenal&#x27;s first-half season performance, and the passages do not contain sufficient detail to make a meaningful comparison between the first and second halves of the season.
+
+What the passages do tell us about the earlier part of the season includes:
+
+- Arsenal extended their **unbeaten run to 13 league matches** from the start of the season, setting a **new Premier League record** [Source 2]
+- They won their **third straight match of November** with goals from Ljungberg, Bergkamp, and Pires against Birmingham City [Source 2]
+- However, they were then held to a **goalless draw by Fulham**, who became the first team to deny Arsenal a goal in 46 league matches at Highbury [Source 2]
+- Chelsea&#x27;s win over Manchester United pushed Arsenal down to **second place** by the end of November [Source 2]
+
+The passages also reference some **defensive resilience** and moments where Arsenal were **not at their best** but still managed results [Sources 1 and 5], and a **2-2 draw** against United [Source 3].
+
+However, the passages do **not provide comprehensive data across both halves of the season**, so a full comparison cannot be made from this information alone.</div>
+    </article>
+    <article class="card" data-cat="reasoning" data-text="how many goals did arsenal&#x27;s midfielders score in matches that arsenal won? the passages provided only contain information about **goalless draws** (0-0 results) involving arsenal — against birmingham city, fulham, manchester united, and newcastle united [sources 1–4]. none of these matches were arsenal wins, and none of the passages contain information about goalscorers or the positions of the players involved.
+
+therefore, **the passages do not contain enough information** to answer the question about how many goals arsenal&#x27;s midfielders scored in matches that arsenal won.">
+      <header class="chead">
+        <span class="qid">q003</span>
+        <span class="badge">reasoning</span>
+        <span class="toks">389 in · 106 out · 3254 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> How many goals did Arsenal&#x27;s midfielders score in matches that Arsenal won?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 5.75 &nbsp;·&nbsp; dense 0.679 &nbsp;·&nbsp; rrf 0.0254</span></div>
+          <div class="ptext">Goals — Arsenal 0, Birmingham City 0 (2004-05-01, Premier League 2003-04). The match finished goalless; no goals were scored by either side.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 5.81 &nbsp;·&nbsp; dense 0.676 &nbsp;·&nbsp; rrf 0.0252</span></div>
+          <div class="ptext">Goals — Arsenal 0, Fulham 0 (2003-11-30, Premier League 2003-04). The match finished goalless; no goals were scored by either side.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 5.75 &nbsp;·&nbsp; dense 0.675 &nbsp;·&nbsp; rrf 0.0244</span></div>
+          <div class="ptext">Goals — Manchester United 0, Arsenal 0 (2003-09-21, Premier League 2003-04). The match finished goalless; no goals were scored by either side.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 5.75 &nbsp;·&nbsp; dense 0.653 &nbsp;·&nbsp; rrf 0.0223</span></div>
+          <div class="ptext">Goals — Newcastle United 0, Arsenal 0 (2004-04-11, Premier League 2003-04). The match finished goalless; no goals were scored by either side.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 9.68 &nbsp;·&nbsp; dense 0.558 &nbsp;·&nbsp; rrf 0.0213</span></div>
+          <div class="ptext">A similar score this time would have been a fair reflection of Arsenal&#x27;s superiority.</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">The passages provided only contain information about **goalless draws** (0-0 results) involving Arsenal — against Birmingham City, Fulham, Manchester United, and Newcastle United [Sources 1–4]. None of these matches were Arsenal wins, and none of the passages contain information about goalscorers or the positions of the players involved.
+
+Therefore, **the passages do not contain enough information** to answer the question about how many goals Arsenal&#x27;s midfielders scored in matches that Arsenal won.</div>
+    </article>
+    <article class="card" data-cat="reasoning" data-text="how many ball recoveries did arsenal make in the opponent&#x27;s half per match? the passages do not contain enough information to answer this question. while the sources provide data on arsenal&#x27;s overall ball recoveries across several matches [sources 1, 2, 3, 5], none of them specify **where** those recoveries occurred — in particular, there is no breakdown distinguishing recoveries made in the **opponent&#x27;s half** versus their own half. therefore, it is not possible to calculate ball recoveries in the opponent&#x27;s half per match from the available data.">
+      <header class="chead">
+        <span class="qid">q004</span>
+        <span class="badge">reasoning</span>
+        <span class="toks">708 in · 103 out · 3434 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> How many ball recoveries did Arsenal make in the opponent&#x27;s half per match?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 5.84 &nbsp;·&nbsp; dense 0.634 &nbsp;·&nbsp; rrf 0.0219</span></div>
+          <div class="ptext">Possession and pressing — Arsenal 1, Portsmouth 1 (2003-09-13, Premier League 2003-04). Arsenal attempted 511 passes (396 completed, 77% accuracy) for 60% possession share. Portsmouth attempted 345 passes (220 completed, 64% accuracy) for 40% possession share. Pressing intensity: Arsenal applied pressure on 165 occasions and recovered the ball 61 times; Portsmouth applied pressure on 211 occasions and recovered the ball 54 times.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 5.84 &nbsp;·&nbsp; dense 0.632 &nbsp;·&nbsp; rrf 0.0215</span></div>
+          <div class="ptext">Possession and pressing — Arsenal 4, Middlesbrough 1 (2004-01-10, Premier League 2003-04). Arsenal attempted 577 passes (470 completed, 81% accuracy) for 61% possession share. Middlesbrough attempted 368 passes (263 completed, 71% accuracy) for 39% possession share. Pressing intensity: Arsenal applied pressure on 134 occasions and recovered the ball 75 times; Middlesbrough applied pressure on 218 occasions and recovered the ball 52 times.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 5.84 &nbsp;·&nbsp; dense 0.627 &nbsp;·&nbsp; rrf 0.0213</span></div>
+          <div class="ptext">Possession and pressing — Arsenal 0, Fulham 0 (2003-11-30, Premier League 2003-04). Arsenal attempted 632 passes (514 completed, 81% accuracy) for 61% possession share. Fulham attempted 401 passes (281 completed, 70% accuracy) for 39% possession share. Pressing intensity: Arsenal applied pressure on 90 occasions and recovered the ball 56 times; Fulham applied pressure on 207 occasions and recovered the ball 43 times.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 7.60 &nbsp;·&nbsp; dense 0.598 &nbsp;·&nbsp; rrf 0.0211</span></div>
+          <div class="ptext">Arsenal scored twice in a minute early in the second half through Robert Pires and an Henry wonder goal, before he completed his treble after 78 minutes.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 5.84 &nbsp;·&nbsp; dense 0.626 &nbsp;·&nbsp; rrf 0.0206</span></div>
+          <div class="ptext">Possession and pressing — Arsenal 2, Chelsea 1 (2003-10-18, Premier League 2003-04). Arsenal attempted 510 passes (405 completed, 79% accuracy) for 52% possession share. Chelsea attempted 479 passes (371 completed, 77% accuracy) for 48% possession share. Pressing intensity: Arsenal applied pressure on 199 occasions and recovered the ball 57 times; Chelsea applied pressure on 142 occasions and recovered the ball 58 times.</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">The passages do not contain enough information to answer this question. While the sources provide data on Arsenal&#x27;s overall ball recoveries across several matches [Sources 1, 2, 3, 5], none of them specify **where** those recoveries occurred — in particular, there is no breakdown distinguishing recoveries made in the **opponent&#x27;s half** versus their own half. Therefore, it is not possible to calculate ball recoveries in the opponent&#x27;s half per match from the available data.</div>
+    </article>
+    <article class="card" data-cat="out_of_corpus" data-text="how did arsenal perform against olympiacos in the 2003-04 champions league? the passages provided do not contain any information about arsenal&#x27;s performance against olympiacos in the 2003-04 champions league. the only champions league details mentioned relate to arsenal being **knocked out in the quarter-finals by chelsea 3–2 on aggregate** [source 2], and a reference to a match at lokomotiv moscow [source 1]. no specific details about a match against olympiacos are included in any of the retrieved passages.">
+      <header class="chead">
+        <span class="qid">q005</span>
+        <span class="badge">out_of_corpus</span>
+        <span class="toks">561 in · 101 out · 2781 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> How did Arsenal perform against Olympiacos in the 2003-04 Champions League?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 13.22 &nbsp;·&nbsp; dense 0.635 &nbsp;·&nbsp; rrf 0.0306</span></div>
+          <div class="ptext">* Football
+* Arsenal
+* Lokomotiv Moscow
+* Champions League 2003-04
+* match reports</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 6.80 &nbsp;·&nbsp; dense 0.672 &nbsp;·&nbsp; rrf 0.0242</span></div>
+          <div class="ptext">Arsenal, meanwhile, had only signed German goalkeeper Jens Lehmann in the 2003 close season, but French striker Thierry Henry was instrumental in Arsenal&#x27;s success. Away from the Premier League, Arsène Wenger&#x27;s team suffered disappointment in the cup competitions; they were knocked-out by League Cup eventual winners Middlesbrough in the semi-finals, lost their grip on the FA Cup (which they held for two consecutive seasons) after being defeated by eventual winners Manchester United in the semi-finals, and were knocked out of the Champions League quarter-finals by Chelsea 3–2 on aggregate. These blows in the FA Cup and Champions League came within a few days of each other, and it was thought that Arsenal might squander their lead of the Premier League for the second successive season, but Arsenal easily defeated Liverpool only days later.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 18.05 &nbsp;·&nbsp; dense 0.587 &nbsp;·&nbsp; rrf 0.0240</span></div>
+          <div class="ptext">Will Arsenal qualify for the next phase of the Champions League?</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 6.11 &nbsp;·&nbsp; dense 0.636 &nbsp;·&nbsp; rrf 0.0210</span></div>
+          <div class="ptext">On this occasion his intemperate conduct has done the rest of the team no lasting harm, even if they would have preferred to win at this stadium for the first time since 1999. Arsenal, given space to consider, can be proud that they completed their mission in the championship so smoothly after the angst of the Champions League loss to Chelsea.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 5.19 &nbsp;·&nbsp; dense 0.663 &nbsp;·&nbsp; rrf 0.0207</span></div>
+          <div class="ptext">Arsenal&#x27;s league record is untainted by defeat, they are homing in on a third consecutive FA Cup and there should, at last, be a genuine attempt on the Champions League &quot;Everyone&#x27;s played them, no one&#x27;s beaten them,&quot; Redknapp said. &quot;No one&#x27;s got a magic formula.&quot;</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">The passages provided do not contain any information about Arsenal&#x27;s performance against Olympiacos in the 2003-04 Champions League. The only Champions League details mentioned relate to Arsenal being **knocked out in the quarter-finals by Chelsea 3–2 on aggregate** [Source 2], and a reference to a match at Lokomotiv Moscow [Source 1]. No specific details about a match against Olympiacos are included in any of the retrieved passages.</div>
+    </article>
+    <article class="card" data-cat="factual_recall" data-text="what was the most expensive transfer arsenal made during the 2003-04 season? based on the available passages, **josé antonio reyes** was described as &quot;the most expensive signing in the club&#x27;s history&quot; at the time of his arrival [source 1]. he was purchased from sevilla during the january transfer window of the 2003-04 season [source 3].
+
+however, the passages do not specify the exact transfer fee paid for reyes, so i cannot provide a precise figure.">
+      <header class="chead">
+        <span class="qid">q006</span>
+        <span class="badge">factual_recall</span>
+        <span class="toks">422 in · 93 out · 2642 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> What was the most expensive transfer Arsenal made during the 2003-04 season?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 18.61 &nbsp;·&nbsp; dense 0.615 &nbsp;·&nbsp; rrf 0.0325</span></div>
+          <div class="ptext">As the soaking pitch was trampled it felt as if Arsenal&#x27;s past, present and future were being churned in the winter darkness. José Antonio Reyes, the most expensive signing in the club&#x27;s history, made his debut and Nicolas Anelka, whose sale to Real Madrid set the Highbury record, was sent off in dubious circumstances after his 89th-minute goal for Manchester City.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 10.50 &nbsp;·&nbsp; dense 0.549 &nbsp;·&nbsp; rrf 0.0243</span></div>
+          <div class="ptext">The former Arsenal striker Alan Smith had called this match the most important in the club&#x27;s history; bearing the cost of their proposed £460m stadium at Ashburton Grove will make continued revenue from this tournament near essential.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 11.38 &nbsp;·&nbsp; dense 0.534 &nbsp;·&nbsp; rrf 0.0236</span></div>
+          <div class="ptext">Arsenal had an initial bid for Van Persie rejected in the January transfer window and Wenger bought Sevilla&#x27;s Jose Reyes instead.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 8.81 &nbsp;·&nbsp; dense 0.551 &nbsp;·&nbsp; rrf 0.0211</span></div>
+          <div class="ptext">* Football
+* Portsmouth
+* Arsenal
+* FA Cup 2003-04
+* match reports</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 13.16 &nbsp;·&nbsp; dense 0.450 &nbsp;·&nbsp; rrf 0.0181</span></div>
+          <div class="ptext">Arsenal&#x27;s unbeaten run on the way to winning the 2003-04 Premiership crown drew universal praise in Sunday&#x27;s newspapers.</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">Based on the available passages, **José Antonio Reyes** was described as &quot;the most expensive signing in the club&#x27;s history&quot; at the time of his arrival [Source 1]. He was purchased from Sevilla during the January transfer window of the 2003-04 season [Source 3].
+
+However, the passages do not specify the exact transfer fee paid for Reyes, so I cannot provide a precise figure.</div>
+    </article>
+    <article class="card" data-cat="factual_recall" data-text="did arsenal lose any match during the 2003-04 premier league season, and if so, which one? based on the passages provided, there is **no information about arsenal losing any match** during the 2003-04 premier league season.
+
+in fact, the passages suggest the opposite — that arsenal maintained an unbeaten record throughout the season:
+
+- [source 2] notes that arsenal held &quot;an unbeaten record that stretched back to the end of the previous season&quot; as of the early matches of 2003-04.
+- [source 1] references disappointments in **cup competitions** (league cup, fa cup, and champions league), but notably does not mention any premier league defeats. it also highlights that arsenal &quot;easily defeated liverpool&quot; when their title lead was under pressure — suggesting their unbeaten run in the league continued.
+
+the passages do reference a draw (arsenal 1–1 portsmouth [source 3]) and a goalless draw (arsenal 0–0 birmingham city [source 5]), but **no losses in the premier league are mentioned in any of the provided passages**.
+
+to give a fully definitive answer, the passages alone are not sufficient to confirm arsenal went the entire season unbeaten, but **nothing in the provided sources indicates a premier league loss**. if you need confirmation of the full unbeaten record, additional sources beyond those provided here would be required.">
+      <header class="chead">
+        <span class="qid">q007</span>
+        <span class="badge">factual_recall</span>
+        <span class="toks">580 in · 277 out · 7275 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> Did Arsenal lose any match during the 2003-04 Premier League season, and if so, which one?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 9.50 &nbsp;·&nbsp; dense 0.744 &nbsp;·&nbsp; rrf 0.0276</span></div>
+          <div class="ptext">Arsenal, meanwhile, had only signed German goalkeeper Jens Lehmann in the 2003 close season, but French striker Thierry Henry was instrumental in Arsenal&#x27;s success. Away from the Premier League, Arsène Wenger&#x27;s team suffered disappointment in the cup competitions; they were knocked-out by League Cup eventual winners Middlesbrough in the semi-finals, lost their grip on the FA Cup (which they held for two consecutive seasons) after being defeated by eventual winners Manchester United in the semi-finals, and were knocked out of the Champions League quarter-finals by Chelsea 3–2 on aggregate. These blows in the FA Cup and Champions League came within a few days of each other, and it was thought that Arsenal might squander their lead of the Premier League for the second successive season, but Arsenal easily defeated Liverpool only days later.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 13.38 &nbsp;·&nbsp; dense 0.687 &nbsp;·&nbsp; rrf 0.0265</span></div>
+          <div class="ptext">Arsenal entered the match in second place in the Premier League after five matches, holding an unbeaten record that stretched back to the end of the previous season. Manchester United were a point behind Arsenal in third place, but they had already lost one match that season, against Southampton three weeks earlier.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 9.50 &nbsp;·&nbsp; dense 0.728 &nbsp;·&nbsp; rrf 0.0263</span></div>
+          <div class="ptext">Arsenal v Portsmouth, Premier League 2003-04, 2003-09-13, Highbury Stadium (match week 5). Final score: Arsenal 1, Portsmouth 1. The match ended 1-1. Managers: Arsène Wenger (Arsenal), Harry Redknapp (Portsmouth).</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 13.18 &nbsp;·&nbsp; dense 0.685 &nbsp;·&nbsp; rrf 0.0261</span></div>
+          <div class="ptext">* Football
+* Portsmouth
+* Arsenal
+* FA Cup 2003-04
+* match reports</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 10.21 &nbsp;·&nbsp; dense 0.695 &nbsp;·&nbsp; rrf 0.0250</span></div>
+          <div class="ptext">Goals — Arsenal 0, Birmingham City 0 (2004-05-01, Premier League 2003-04). The match finished goalless; no goals were scored by either side.</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">Based on the passages provided, there is **no information about Arsenal losing any match** during the 2003-04 Premier League season.
+
+In fact, the passages suggest the opposite — that Arsenal maintained an unbeaten record throughout the season:
+
+- [Source 2] notes that Arsenal held &quot;an unbeaten record that stretched back to the end of the previous season&quot; as of the early matches of 2003-04.
+- [Source 1] references disappointments in **cup competitions** (League Cup, FA Cup, and Champions League), but notably does not mention any Premier League defeats. It also highlights that Arsenal &quot;easily defeated Liverpool&quot; when their title lead was under pressure — suggesting their unbeaten run in the league continued.
+
+The passages do reference a draw (Arsenal 1–1 Portsmouth [Source 3]) and a goalless draw (Arsenal 0–0 Birmingham City [Source 5]), but **no losses in the Premier League are mentioned in any of the provided passages**.
+
+To give a fully definitive answer, the passages alone are not sufficient to confirm Arsenal went the entire season unbeaten, but **nothing in the provided sources indicates a Premier League loss**. If you need confirmation of the full unbeaten record, additional sources beyond those provided here would be required.</div>
+    </article>
+    <article class="card" data-cat="factual_recall" data-text="how many red cards did arsenal players receive during the 2003-04 premier league season? based on the available passages, i can only confirm **one red card** received by an arsenal player during the 2003-04 premier league season: ashley cole, who was sent off in the 71st minute during the leicester city 1–1 arsenal match on 6 december 2003 [source 3].
+
+however, the passages provided cover only a limited number of matches from that season, so there may have been additional red cards in matches not represented in the retrieved sources. i cannot give a complete and definitive total based solely on the information available here.">
+      <header class="chead">
+        <span class="qid">q008</span>
+        <span class="badge">factual_recall</span>
+        <span class="toks">445 in · 124 out · 6287 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> How many red cards did Arsenal players receive during the 2003-04 Premier League season?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 17.35 &nbsp;·&nbsp; dense 0.670 &nbsp;·&nbsp; rrf 0.0311</span></div>
+          <div class="ptext">Disciplinary — Arsenal 5, Leeds United 0 (2004-04-16, Premier League 2003-04). No yellow or red cards were issued in this match.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 17.35 &nbsp;·&nbsp; dense 0.641 &nbsp;·&nbsp; rrf 0.0285</span></div>
+          <div class="ptext">Disciplinary — Arsenal 2, Charlton Athletic 1 (2004-02-28, Premier League 2003-04). No yellow or red cards were issued in this match.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 7.26 &nbsp;·&nbsp; dense 0.728 &nbsp;·&nbsp; rrf 0.0252</span></div>
+          <div class="ptext">Disciplinary — Leicester City 1, Arsenal 1 (2003-12-06, Premier League 2003-04). Card totals: Leicester City: 1 yellow; Arsenal: 1 yellow, 1 red. Bookings in chronological order: 49th minute — Leslie Ferdinand (Leicester City), yellow card. 49th minute — Jens Lehmann (Arsenal), yellow card. 71st minute — Ashley Cole (Arsenal), red card.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 12.93 &nbsp;·&nbsp; dense 0.580 &nbsp;·&nbsp; rrf 0.0242</span></div>
+          <div class="ptext">* Football
+* Tottenham Hotspur
+* Arsenal
+* Premier League 2003-04
+* match reports</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 8.81 &nbsp;·&nbsp; dense 0.610 &nbsp;·&nbsp; rrf 0.0222</span></div>
+          <div class="ptext">* Football
+* Portsmouth
+* Arsenal
+* FA Cup 2003-04
+* match reports</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">Based on the available passages, I can only confirm **one red card** received by an Arsenal player during the 2003-04 Premier League season: Ashley Cole, who was sent off in the 71st minute during the Leicester City 1–1 Arsenal match on 6 December 2003 [Source 3].
+
+However, the passages provided cover only a limited number of matches from that season, so there may have been additional red cards in matches not represented in the retrieved sources. I cannot give a complete and definitive total based solely on the information available here.</div>
+    </article>
+    <article class="card" data-cat="out_of_corpus" data-text="how many corners did arsenal win in the home match against manchester city? the passages provided do not contain any information about a home match against manchester city or the number of corners arsenal won in such a match. i cannot answer this question based on the available sources.">
+      <header class="chead">
+        <span class="qid">q009</span>
+        <span class="badge">out_of_corpus</span>
+        <span class="toks">765 in · 41 out · 2342 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> How many corners did Arsenal win in the home match against Manchester City?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 11.32 &nbsp;·&nbsp; dense 0.683 &nbsp;·&nbsp; rrf 0.0309</span></div>
+          <div class="ptext">The final match of the month was against Charlton at Highbury. Arsenal scored twice in the space of the opening four minutes, but by the end were &quot;clinging to their lead like nervous kittens&quot;. After 27 games, the team stood in first position and had accumulated 67 points. They were nine points clear of both Chelsea and Manchester United.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 10.39 &nbsp;·&nbsp; dense 0.676 &nbsp;·&nbsp; rrf 0.0295</span></div>
+          <div class="ptext">In May, successive draws at home to Birmingham City and Portsmouth left Arsenal with 84 points from 36 games. Reyes scored the only goal of the match against Fulham; he profited from a mistake by goalkeeper Edwin van der Sar: &quot;The Dutchman tried to go past the Arsenal forward, but instead gifted possession and with it the easiest of open goals.&quot; Arsenal&#x27;s final game of the league season was against Leicester City. They conceded the opening goal, but turned the match around in the second half through goals from Henry and Vieira. With 26 wins, 12 draws and no defeats, the team became the first since Preston North End in 1888–89 to go through a league season undefeated. Reviewing the match and overall season, Amy Lawrence of *The Observer* wrote: &quot;Arsenal&#x27;s achievement may not make them &#x27;great&#x27; in everyone&#x27;s opinion – those who define greatness only by European Cups, back-to-back titles, and triple cartwheels on the way to every goal – but it is staggering in its own right.&quot;</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 11.89 &nbsp;·&nbsp; dense 0.626 &nbsp;·&nbsp; rrf 0.0283</span></div>
+          <div class="ptext">The following day Arsenal narrowly win their FA Cup semi-final against Sheffield United.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 13.25 &nbsp;·&nbsp; dense 0.618 &nbsp;·&nbsp; rrf 0.0276</span></div>
+          <div class="ptext">Arsenal entered the match in second place in the Premier League after five matches, holding an unbeaten record that stretched back to the end of the previous season. Manchester United were a point behind Arsenal in third place, but they had already lost one match that season, against Southampton three weeks earlier.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 9.91 &nbsp;·&nbsp; dense 0.641 &nbsp;·&nbsp; rrf 0.0265</span></div>
+          <div class="ptext">A tightly fought match against Chelsea at home was settled by a second-half error by goalkeeper Carlo Cudicini, which presented Henry with his seventh league goal in nine matches. Both teams up until that point were level on points at the top of the table and unbeaten. Wenger noted after the match that Chelsea&#x27;s bigger squad would serve them well as the season progressed, but stressed his smaller squad had stability: &quot;We have been together for years and have the comfort of knowing we have won things before. When we are challenged, we become even more united.&quot; Arsenal ended October with a 1–1 draw against Charlton Athletic. After 10 games, Arsenal garnered 24 points. The point earnt at Charlton was enough for the team to move back into first position, which had been occupied by Chelsea.</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">The passages provided do not contain any information about a home match against Manchester City or the number of corners Arsenal won in such a match. I cannot answer this question based on the available sources.</div>
+    </article>
+    <article class="card" data-cat="comparison" data-text="who received more yellow cards during the season — arsenal&#x27;s defenders or their midfielders? based on the available passages, i can only identify a limited number of yellow cards issued to arsenal players:
+
+**defenders:**
+- sol campbell – yellow card [source 4]
+- kolo touré – yellow card [source 4]
+- ashley cole – yellow card [source 5]
+
+**midfielders:**
+- patrick vieira – yellow card [source 5]
+- laureano bisan-etame mayer (lauren) – yellow card [source 5] *(note: lauren was typically a right back/defender, not a midfielder)*
+
+the passages also mention jens lehmann (goalkeeper) receiving a yellow card [source 1], but do not provide full disciplinary records across the entire season.
+
+**the passages do not contain enough information to answer this question fully.** only a handful of matches include disciplinary data, and a complete season-wide breakdown of yellow cards by position is not available in the provided sources. a definitive comparison between arsenal&#x27;s defenders and midfielders for the full 2003-04 season cannot be made from these passages alone.">
+      <header class="chead">
+        <span class="qid">q010</span>
+        <span class="badge">comparison</span>
+        <span class="toks">585 in · 245 out · 6249 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> Who received more yellow cards during the season — Arsenal&#x27;s defenders or their midfielders?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 11.70 &nbsp;·&nbsp; dense 0.699 &nbsp;·&nbsp; rrf 0.0292</span></div>
+          <div class="ptext">Van Nistelrooy and Arsenal keeper Jens Lehmann were also shown yellow cards as players squared up to each other.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 18.63 &nbsp;·&nbsp; dense 0.670 &nbsp;·&nbsp; rrf 0.0282</span></div>
+          <div class="ptext">Disciplinary — Arsenal 5, Leeds United 0 (2004-04-16, Premier League 2003-04). No yellow or red cards were issued in this match.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 18.63 &nbsp;·&nbsp; dense 0.666 &nbsp;·&nbsp; rrf 0.0279</span></div>
+          <div class="ptext">Disciplinary — Arsenal 2, Charlton Athletic 1 (2004-02-28, Premier League 2003-04). No yellow or red cards were issued in this match.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 9.22 &nbsp;·&nbsp; dense 0.718 &nbsp;·&nbsp; rrf 0.0263</span></div>
+          <div class="ptext">Disciplinary — Arsenal 1, Portsmouth 1 (2003-09-13, Premier League 2003-04). Card totals: Arsenal: 2 yellow; Portsmouth: 2 yellow. Bookings in chronological order: 9th minute — Sulzeer Jeremiah &#x27;&#x27;Sol&#x27; Campbell (Arsenal), yellow card. 45th minute — Arjan de Zeeuw (Portsmouth), yellow card. 63rd minute — Sébastien Schemmel (Portsmouth), yellow card. 76th minute — Kolo Habib Touré (Arsenal), yellow card.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 9.30 &nbsp;·&nbsp; dense 0.717 &nbsp;·&nbsp; rrf 0.0263</span></div>
+          <div class="ptext">Disciplinary — Arsenal 4, Liverpool 2 (2004-04-09, Premier League 2003-04). Card totals: Arsenal: 3 yellow; Liverpool: 1 yellow. Bookings in chronological order: 28th minute — Ashley Cole (Arsenal), yellow card. 63rd minute — Patrick Vieira (Arsenal), yellow card. 72nd minute — Laureano Bisan-Etame Mayer (Arsenal), yellow card. 82nd minute — El-Hadji Ousseynou Diouf (Liverpool), yellow card.</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">Based on the available passages, I can only identify a limited number of yellow cards issued to Arsenal players:
+
+**Defenders:**
+- Sol Campbell – yellow card [Source 4]
+- Kolo Touré – yellow card [Source 4]
+- Ashley Cole – yellow card [Source 5]
+
+**Midfielders:**
+- Patrick Vieira – yellow card [Source 5]
+- Laureano Bisan-Etame Mayer (Lauren) – yellow card [Source 5] *(Note: Lauren was typically a right back/defender, not a midfielder)*
+
+The passages also mention Jens Lehmann (goalkeeper) receiving a yellow card [Source 1], but do not provide full disciplinary records across the entire season.
+
+**The passages do not contain enough information to answer this question fully.** Only a handful of matches include disciplinary data, and a complete season-wide breakdown of yellow cards by position is not available in the provided sources. A definitive comparison between Arsenal&#x27;s defenders and midfielders for the full 2003-04 season cannot be made from these passages alone.</div>
+    </article>
+    <article class="card" data-cat="comparison" data-text="who played more minutes during the season — thierry henry or freddie ljungberg? the passages provided do not contain any information about total minutes played by thierry henry or freddie ljungberg across the 2003-04 season. while both players are mentioned in various match contexts [sources 1-5], there is no statistical data regarding their respective minute tallies that would allow me to make this comparison.
+
+i cannot answer this question based solely on the information available in the passages.">
+      <header class="chead">
+        <span class="qid">q011</span>
+        <span class="badge">comparison</span>
+        <span class="toks">493 in · 90 out · 3126 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> Who played more minutes during the season — Thierry Henry or Freddie Ljungberg?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 11.57 &nbsp;·&nbsp; dense 0.550 &nbsp;·&nbsp; rrf 0.0301</span></div>
+          <div class="ptext">Freddie Ljungberg, Dennis Bergkamp and Robert Pires scored as Arsenal extended their unbeaten run since the start of the season to 13 games - a new Premiership record.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 12.44 &nbsp;·&nbsp; dense 0.528 &nbsp;·&nbsp; rrf 0.0299</span></div>
+          <div class="ptext">Hislop repeated the heroics after 48 minutes when Freddie Ljungberg teed up Henry, but the goalkeeper dived brilliantly to his left to turn the shot on to the bar.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 9.68 &nbsp;·&nbsp; dense 0.527 &nbsp;·&nbsp; rrf 0.0267</span></div>
+          <div class="ptext">Thierry Henry gave absolutely everything until the very last second of the game</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 10.06 &nbsp;·&nbsp; dense 0.519 &nbsp;·&nbsp; rrf 0.0261</span></div>
+          <div class="ptext">The slight decline of Arsenal from the Double season was, in part, bound up with the travails of Robert Pires and Freddie Ljungberg. After missing the 2002 World Cup because of knee surgery the Frenchman was soon back in action but that type of speedy return to the fray is deceptive.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 8.12 &nbsp;·&nbsp; dense 0.542 &nbsp;·&nbsp; rrf 0.0233</span></div>
+          <div class="ptext">That breakthrough stunned Lokomotiv and there was a numbness to their play thereafter. If the Highbury crowd were restless it was purely because of their side&#x27;s delay in capitalising on measured, confident play. After half an hour Dennis Bergkamp glanced a Freddie Ljungberg pass to Henry, who executed his favourite manoeuvre from the left by stepping across Dmitry Sennikov but failed to find the far corner of the net.</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">The passages provided do not contain any information about total minutes played by Thierry Henry or Freddie Ljungberg across the 2003-04 season. While both players are mentioned in various match contexts [Sources 1-5], there is no statistical data regarding their respective minute tallies that would allow me to make this comparison.
+
+I cannot answer this question based solely on the information available in the passages.</div>
+    </article>
+    <article class="card" data-cat="reasoning" data-text="how many goals did arsenal&#x27;s full backs contribute to during the season, either scoring or assisting? the passages provided do not contain sufficient information to answer this question. while the sources include details about several specific matches (all of which were goalless draws) [sources 1-4] and one brief mention of a birmingham city match where ljungberg, bergkamp, and pires scored [source 5], there is no comprehensive data across the full 2003-04 season regarding goals scored or assisted specifically by arsenal&#x27;s full backs.
+
+to accurately answer a question about full back goal contributions across the entire season, i would need detailed match-by-match goal and assist data for the full 38-game premier league season, broken down by position or individual player. that information is not present in the passages provided.">
+      <header class="chead">
+        <span class="qid">q012</span>
+        <span class="badge">reasoning</span>
+        <span class="toks">631 in · 156 out · 4650 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> How many goals did Arsenal&#x27;s full backs contribute to during the season, either scoring or assisting?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 13.98 &nbsp;·&nbsp; dense 0.615 &nbsp;·&nbsp; rrf 0.0315</span></div>
+          <div class="ptext">Goals — Arsenal 0, Fulham 0 (2003-11-30, Premier League 2003-04). The match finished goalless; no goals were scored by either side.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 13.81 &nbsp;·&nbsp; dense 0.613 &nbsp;·&nbsp; rrf 0.0303</span></div>
+          <div class="ptext">Goals — Arsenal 0, Birmingham City 0 (2004-05-01, Premier League 2003-04). The match finished goalless; no goals were scored by either side.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 13.81 &nbsp;·&nbsp; dense 0.599 &nbsp;·&nbsp; rrf 0.0294</span></div>
+          <div class="ptext">Goals — Manchester United 0, Arsenal 0 (2003-09-21, Premier League 2003-04). The match finished goalless; no goals were scored by either side.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 13.81 &nbsp;·&nbsp; dense 0.590 &nbsp;·&nbsp; rrf 0.0278</span></div>
+          <div class="ptext">Goals — Newcastle United 0, Arsenal 0 (2004-04-11, Premier League 2003-04). The match finished goalless; no goals were scored by either side.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 13.71 &nbsp;·&nbsp; dense 0.569 &nbsp;·&nbsp; rrf 0.0244</span></div>
+          <div class="ptext">Arsenal did not play another game for a fortnight because of the international football break. On the resumption of club football, they played Birmingham City away from home. As suspensions came into action and there were injuries to first-team players, Wenger was forced to reshuffle his team. Clichy was handed his full debut and Pascal Cygan made his first start of the season, partnering Campbell. Ljungberg opened the scoring for Arsenal inside four minutes; further goals by Bergkamp and Pires ensured the team won their third straight match of November. By extending their unbeaten run from the start of the season to 13 league matches, Arsenal set a new Premier League record. They were then held by Fulham to a goalless draw who became the first team to deny Arsenal from scoring in 46 league matches at Highbury. *The Guardian* correspondent David Lacey summarised Arsenal&#x27;s football on the day as &quot;strong in the string section but short on percussion&quot; and noted they reverted to the pattern of scoring a perfect goal, instead of being efficient. Chelsea&#x27;s 1–0 win over Manchester United meant Arsenal moved down to second place on the final day of November.</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">The passages provided do not contain sufficient information to answer this question. While the sources include details about several specific matches (all of which were goalless draws) [Sources 1-4] and one brief mention of a Birmingham City match where Ljungberg, Bergkamp, and Pires scored [Source 5], there is no comprehensive data across the full 2003-04 season regarding goals scored or assisted specifically by Arsenal&#x27;s full backs.
+
+To accurately answer a question about full back goal contributions across the entire season, I would need detailed match-by-match goal and assist data for the full 38-game Premier League season, broken down by position or individual player. That information is not present in the passages provided.</div>
+    </article>
+    <article class="card" data-cat="reasoning" data-text="how many of arsenal&#x27;s goals were headed goals from set pieces? based on the passages provided, i can only identify one goal with clear heading detail: teddy sheringham&#x27;s headed goal in [source 2] — but that was scored by **portsmouth**, not arsenal.
+
+the passages do not contain sufficient information to determine how many of arsenal&#x27;s goals across the 2003-04 season were headed goals from set pieces. the goal descriptions available are very limited, and none of the arsenal goals mentioned (thierry henry&#x27;s right-foot finish in [source 2] and pires&#x27;s finish in [source 5]) are headed set-piece goals.">
+      <header class="chead">
+        <span class="qid">q013</span>
+        <span class="badge">reasoning</span>
+        <span class="toks">506 in · 129 out · 3812 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> How many of Arsenal&#x27;s goals were headed goals from set pieces?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 13.11 &nbsp;·&nbsp; dense 0.637 &nbsp;·&nbsp; rrf 0.0313</span></div>
+          <div class="ptext">Goals — Arsenal 0, Birmingham City 0 (2004-05-01, Premier League 2003-04). The match finished goalless; no goals were scored by either side.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 10.57 &nbsp;·&nbsp; dense 0.651 &nbsp;·&nbsp; rrf 0.0306</span></div>
+          <div class="ptext">Goals — Arsenal 1, Portsmouth 1 (2003-09-13, Premier League 2003-04). 1st goal, 25th minute: Teddy Sheringham (Portsmouth) headed home, xG 0.62. Assisted by Steve Stone. 2nd goal, 38th minute: Thierry Henry (Arsenal) finished with a right foot (from other), xG 0.78.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 13.11 &nbsp;·&nbsp; dense 0.619 &nbsp;·&nbsp; rrf 0.0299</span></div>
+          <div class="ptext">Goals — Newcastle United 0, Arsenal 0 (2004-04-11, Premier League 2003-04). The match finished goalless; no goals were scored by either side.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 13.25 &nbsp;·&nbsp; dense 0.611 &nbsp;·&nbsp; rrf 0.0296</span></div>
+          <div class="ptext">Goals — Arsenal 0, Fulham 0 (2003-11-30, Premier League 2003-04). The match finished goalless; no goals were scored by either side.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 9.71 &nbsp;·&nbsp; dense 0.635 &nbsp;·&nbsp; rrf 0.0289</span></div>
+          <div class="ptext">No one else in England quite devises goals like Arsenal&#x27;s second here. In the 35th minute, with Robert Pires as instigator, they were sweeping comfortable passes in midfield before Bergkamp snapped the move into ruthlessness with a ball beyond Stephen Kelly for Vieira to place the cut-back that Pires steered expertly into the corner of the net.</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">Based on the passages provided, I can only identify one goal with clear heading detail: Teddy Sheringham&#x27;s headed goal in [Source 2] — but that was scored by **Portsmouth**, not Arsenal.
+
+The passages do not contain sufficient information to determine how many of Arsenal&#x27;s goals across the 2003-04 season were headed goals from set pieces. The goal descriptions available are very limited, and none of the Arsenal goals mentioned (Thierry Henry&#x27;s right-foot finish in [Source 2] and Pires&#x27;s finish in [Source 5]) are headed set-piece goals.</div>
+    </article>
+    <article class="card" data-cat="ambiguous" data-text="how many goals did thierry henry score against chelsea? the passages provided do not contain any information about arsenal matches against chelsea during the 2003-04 premier league season. therefore, i cannot answer how many goals thierry henry scored against chelsea based solely on the available sources.">
+      <header class="chead">
+        <span class="qid">q014</span>
+        <span class="badge">ambiguous</span>
+        <span class="toks">876 in · 50 out · 2105 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> How many goals did Thierry Henry score against Chelsea?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 9.68 &nbsp;·&nbsp; dense 0.707 &nbsp;·&nbsp; rrf 0.0323</span></div>
+          <div class="ptext">Goals — Arsenal 2, Southampton 0 (2004-02-10, Premier League 2003-04). 1st goal, 30th minute: Thierry Henry (Arsenal) finished with a left foot, xG 0.15. Assisted by Robert Pirès. 2nd goal, 92nd minute: Thierry Henry (Arsenal) finished with a right foot, xG 0.26.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 9.51 &nbsp;·&nbsp; dense 0.680 &nbsp;·&nbsp; rrf 0.0318</span></div>
+          <div class="ptext">Goals — Aston Villa 0, Arsenal 2 (2004-01-18, Premier League 2003-04). 1st goal, 28th minute: Thierry Henry (Arsenal) finished with a right foot (from free kick), xG 0.09. 2nd goal, 52nd minute: Thierry Henry (Arsenal) finished with a right foot (from other), xG 0.78.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 7.76 &nbsp;·&nbsp; dense 0.677 &nbsp;·&nbsp; rrf 0.0302</span></div>
+          <div class="ptext">Goals — Arsenal 1, Portsmouth 1 (2003-09-13, Premier League 2003-04). 1st goal, 25th minute: Teddy Sheringham (Portsmouth) headed home, xG 0.62. Assisted by Steve Stone. 2nd goal, 38th minute: Thierry Henry (Arsenal) finished with a right foot (from other), xG 0.78.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 8.01 &nbsp;·&nbsp; dense 0.644 &nbsp;·&nbsp; rrf 0.0289</span></div>
+          <div class="ptext">Goals — Arsenal 5, Leeds United 0 (2004-04-16, Premier League 2003-04). 1st goal, 5th minute: Robert Pirès (Arsenal) finished with a right foot (from free kick), xG 0.11. Assisted by Dennis Bergkamp. 2nd goal, 26th minute: Thierry Henry (Arsenal) finished with a left foot (from throw in), xG 0.52. Assisted by Gilberto Aparecido da Silva. 3rd goal, 32nd minute: Thierry Henry (Arsenal) finished with a right foot lob (from other), xG 0.78. 4th goal, 49th minute: Thierry Henry (Arsenal) finished with a right foot (from counter), xG 0.21. Assisted by Gilberto Aparecido da Silva. 5th goal, 66th minute: Thierry Henry (Arsenal) finished with a right foot, xG 0.45. Assisted by Robert Pirès.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 7.95 &nbsp;·&nbsp; dense 0.649 &nbsp;·&nbsp; rrf 0.0286</span></div>
+          <div class="ptext">Goals — Arsenal 3, Wolverhampton Wanderers 0 (2003-12-26, Premier League 2003-04). 1st goal, 12th minute: own goal by Jody Craddock (Wolverhampton Wanderers) (from corner), credited to Arsenal. 2nd goal, 19th minute: Thierry Henry (Arsenal) finished with a right foot, xG 0.21. Assisted by Patrick Vieira. 3rd goal, 88th minute: Thierry Henry (Arsenal) finished with a left foot (from counter), xG 0.11. Assisted by Eduardo César Daude Gaspar.</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">The passages provided do not contain any information about Arsenal matches against Chelsea during the 2003-04 Premier League season. Therefore, I cannot answer how many goals Thierry Henry scored against Chelsea based solely on the available sources.</div>
+    </article>
+    <article class="card" data-cat="ambiguous" data-text="how many successful passes did vieira complete in arsenal&#x27;s derby matches against spurs, chelsea, and manchester united? the passages provided do not contain any information about vieira&#x27;s individual pass completion statistics. the passing data in sources 1–4 covers only team-level totals for arsenal&#x27;s matches against manchester city (sources 1 and 3) and manchester united (sources 2 and 4). there are no match data passages included for derby matches against tottenham hotspur or chelsea, and none of the available sources break down passing statistics by individual player.
+
+therefore, i cannot answer this question based on the information provided.">
+      <header class="chead">
+        <span class="qid">q015</span>
+        <span class="badge">ambiguous</span>
+        <span class="toks">837 in · 115 out · 7198 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> How many successful passes did Vieira complete in Arsenal&#x27;s derby matches against Spurs, Chelsea, and Manchester United?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 8.07 &nbsp;·&nbsp; dense 0.596 &nbsp;·&nbsp; rrf 0.0276</span></div>
+          <div class="ptext">Possession and pressing — Arsenal 2, Manchester City 1 (2004-02-01, Premier League 2003-04). Arsenal attempted 582 passes (469 completed, 81% accuracy) for 60% possession share. Manchester City attempted 387 passes (255 completed, 66% accuracy) for 40% possession share. Pressing intensity: Arsenal applied pressure on 97 occasions and recovered the ball 65 times; Manchester City applied pressure on 171 occasions and recovered the ball 59 times.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 8.07 &nbsp;·&nbsp; dense 0.595 &nbsp;·&nbsp; rrf 0.0269</span></div>
+          <div class="ptext">Possession and pressing — Arsenal 1, Manchester United 1 (2004-03-28, Premier League 2003-04). Arsenal attempted 364 passes (261 completed, 72% accuracy) for 44% possession share. Manchester United attempted 465 passes (343 completed, 74% accuracy) for 56% possession share. Pressing intensity: Arsenal applied pressure on 131 occasions and recovered the ball 65 times; Manchester United applied pressure on 155 occasions and recovered the ball 62 times.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 8.07 &nbsp;·&nbsp; dense 0.583 &nbsp;·&nbsp; rrf 0.0260</span></div>
+          <div class="ptext">Possession and pressing — Manchester City 1, Arsenal 2 (2003-08-31, Premier League 2003-04). Manchester City attempted 450 passes (277 completed, 62% accuracy) for 45% possession share. Arsenal attempted 554 passes (416 completed, 75% accuracy) for 55% possession share. Pressing intensity: Manchester City applied pressure on 132 occasions and recovered the ball 54 times; Arsenal applied pressure on 93 occasions and recovered the ball 77 times.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 8.07 &nbsp;·&nbsp; dense 0.573 &nbsp;·&nbsp; rrf 0.0257</span></div>
+          <div class="ptext">Possession and pressing — Manchester United 0, Arsenal 0 (2003-09-21, Premier League 2003-04). Manchester United attempted 519 passes (392 completed, 76% accuracy) for 51% possession share. Arsenal attempted 490 passes (386 completed, 79% accuracy) for 49% possession share. Pressing intensity: Manchester United applied pressure on 147 occasions and recovered the ball 61 times; Arsenal applied pressure on 132 occasions and recovered the ball 59 times.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 7.24 &nbsp;·&nbsp; dense 0.599 &nbsp;·&nbsp; rrf 0.0255</span></div>
+          <div class="ptext">A Saturday lunchtime kick-off against Chelsea saw the return of Henry; he was absent in Arsenal&#x27;s FA Cup fifth round win against the same opposition. Arsenal found themselves a goal down after 27 seconds, but responded with an equaliser in the 15th minute – Bergkamp&#x27;s &quot;delicately curving pass&quot; found Vieira on the left side to shoot the ball past goalkeeper Neil Sullivan. The winner came six minutes later: Sullivan misjudged a corner taken by Henry, which allowed Edu to shoot into an empty net. Arsenal&#x27;s lead was now seven and it represented &quot;a stronger position than any they held last season&quot; according to Wenger. Touré&#x27;s transition into a defender was highlighted in *The Times* football supplement:</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">The passages provided do not contain any information about Vieira&#x27;s individual pass completion statistics. The passing data in Sources 1–4 covers only team-level totals for Arsenal&#x27;s matches against Manchester City (Sources 1 and 3) and Manchester United (Sources 2 and 4). There are no match data passages included for derby matches against Tottenham Hotspur or Chelsea, and none of the available sources break down passing statistics by individual player.
+
+Therefore, I cannot answer this question based on the information provided.</div>
+    </article>
+    <article class="card" data-cat="out_of_corpus" data-text="how many times did arsène wenger criticise the referee in post-match press conferences during the season? the passages do not contain enough information to answer this question. while the passages do include a couple of instances of wenger commenting on refereeing decisions — such as his remarks about a free-kick goal and the handling of danny mills&#x27; gamesmanship during a penalty [source 1, source 5] — they provide no comprehensive record of how many times wenger criticised referees in post-match press conferences across the entire 2003-04 season. a precise count cannot be determined from the information available here.">
+      <header class="chead">
+        <span class="qid">q016</span>
+        <span class="badge">out_of_corpus</span>
+        <span class="toks">538 in · 114 out · 4487 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> How many times did Arsène Wenger criticise the referee in post-match press conferences during the season?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 12.82 &nbsp;·&nbsp; dense 0.590 &nbsp;·&nbsp; rrf 0.0300</span></div>
+          <div class="ptext">Arsène Wenger, a victor still relishing Manchester United&#x27;s defeat at Wolves the day before, could indulge in tact over the free-kick goal. &quot;In fairness,&quot; he said, &quot;the rule maybe is unclear.&quot; That was as far as the concord went, with the managers in complete disagreement over the penalty. It is impossible to dispute, however, that the reactions of a referee had separated the teams.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 11.33 &nbsp;·&nbsp; dense 0.635 &nbsp;·&nbsp; rrf 0.0282</span></div>
+          <div class="ptext">Wenger said that at the start of this season he had &quot;never expected&quot; his team to be capable of such a feat, which they completed with a 2-1 defeat of Leicester City on Saturday - which was also the last Premiership match for the referee Paul Durkin.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 11.60 &nbsp;·&nbsp; dense 0.569 &nbsp;·&nbsp; rrf 0.0270</span></div>
+          <div class="ptext">Arsène Wenger won the Premier League Manager of the Year award. His team won 26 games, losing none and drawing 12 scoring 73 goals, conceding 26.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 10.54 &nbsp;·&nbsp; dense 0.551 &nbsp;·&nbsp; rrf 0.0248</span></div>
+          <div class="ptext">It is unlikely that Wenger would suppose he had eclipsed that great predecessor and, in any case, there is more pride in creating a side that floods any lover of football with pleasure. The Frenchman may just have been piqued that the expressiveness did not bring victory.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 12.11 &nbsp;·&nbsp; dense 0.518 &nbsp;·&nbsp; rrf 0.0244</span></div>
+          <div class="ptext">Henry - who has missed a few spot-kicks this season - had his nerves tested by Danny Mills, who did the usual sweet-nothings routine as he stood in front of Arsenal&#x27;s top scorer to try to put him off. &#x27;The referee should take action and at least tell him to go away,&#x27; Wenger noted.</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">The passages do not contain enough information to answer this question. While the passages do include a couple of instances of Wenger commenting on refereeing decisions — such as his remarks about a free-kick goal and the handling of Danny Mills&#x27; gamesmanship during a penalty [Source 1, Source 5] — they provide no comprehensive record of how many times Wenger criticised referees in post-match press conferences across the entire 2003-04 season. A precise count cannot be determined from the information available here.</div>
+    </article>
+    <article class="card" data-cat="factual_recall" data-text="what was the exact final score in arsenal&#x27;s home match against tottenham hotspur? based on [source 4], arsenal&#x27;s home match against tottenham hotspur at highbury stadium on 8 november 2003 ended with a final score of **arsenal 2–1 tottenham hotspur**.">
+      <header class="chead">
+        <span class="qid">q017</span>
+        <span class="badge">factual_recall</span>
+        <span class="toks">959 in · 57 out · 2953 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> What was the exact final score in Arsenal&#x27;s home match against Tottenham Hotspur?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 14.44 &nbsp;·&nbsp; dense 0.708 &nbsp;·&nbsp; rrf 0.0325</span></div>
+          <div class="ptext">Tottenham Hotspur v Arsenal, Premier League 2003-04, 2004-04-25, White Hart Lane (match week 2). Final score: Tottenham Hotspur 2, Arsenal 2. The match ended 2-2. Managers: David Pleat (Tottenham Hotspur), Arsène Wenger (Arsenal).</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 12.47 &nbsp;·&nbsp; dense 0.730 &nbsp;·&nbsp; rrf 0.0320</span></div>
+          <div class="ptext">The final match of the month was against Charlton at Highbury. Arsenal scored twice in the space of the opening four minutes, but by the end were &quot;clinging to their lead like nervous kittens&quot;. After 27 games, the team stood in first position and had accumulated 67 points. They were nine points clear of both Chelsea and Manchester United.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 12.90 &nbsp;·&nbsp; dense 0.683 &nbsp;·&nbsp; rrf 0.0304</span></div>
+          <div class="ptext">In May, successive draws at home to Birmingham City and Portsmouth left Arsenal with 84 points from 36 games. Reyes scored the only goal of the match against Fulham; he profited from a mistake by goalkeeper Edwin van der Sar: &quot;The Dutchman tried to go past the Arsenal forward, but instead gifted possession and with it the easiest of open goals.&quot; Arsenal&#x27;s final game of the league season was against Leicester City. They conceded the opening goal, but turned the match around in the second half through goals from Henry and Vieira. With 26 wins, 12 draws and no defeats, the team became the first since Preston North End in 1888–89 to go through a league season undefeated. Reviewing the match and overall season, Amy Lawrence of *The Observer* wrote: &quot;Arsenal&#x27;s achievement may not make them &#x27;great&#x27; in everyone&#x27;s opinion – those who define greatness only by European Cups, back-to-back titles, and triple cartwheels on the way to every goal – but it is staggering in its own right.&quot;</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 9.54 &nbsp;·&nbsp; dense 0.689 &nbsp;·&nbsp; rrf 0.0280</span></div>
+          <div class="ptext">Arsenal v Tottenham Hotspur, Premier League 2003-04, 2003-11-08, Highbury Stadium (match week 12). Final score: Arsenal 2, Tottenham Hotspur 1. Arsenal won 2-1. Managers: Arsène Wenger (Arsenal), David Pleat (Tottenham Hotspur).</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 13.79 &nbsp;·&nbsp; dense 0.649 &nbsp;·&nbsp; rrf 0.0254</span></div>
+          <div class="ptext">Arsenal began November with a trip to Elland Road to face Leeds United. There were no changes to the team from the Charlton game; for Leeds, Pennant started against his parent club after being granted permission by Wenger. Arsenal&#x27;s victory by four goals to one was identical to the scoreline in the corresponding fixture of last season. In a match report for the *News of the World*, journalist Martin Samuel picked Henry as the man of the match and asserted Arsenal remained the team to beat. Attention soon turned to the North London derby, where Arsenal played Tottenham Hotspur on 8 November 2003. Tottenham had not beaten their rivals since November 1999 and their last win at Highbury had come a decade previously. Kanu was brought into the starting line-up to partner Henry, as Wiltord was ruled out with a calf strain. Arsenal conceded an early goal after Darren Anderton capitalised on a defensive mix-up, but they scored two late goals in what was described as &quot;another stuttering&quot; performance in *The Observer*. The result put Arsenal four points clear in first, albeit temporarily as Chelsea&#x27;s win at home to Newcastle United 24 hours later cut their gap to one point.</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">Based on [Source 4], Arsenal&#x27;s home match against Tottenham Hotspur at Highbury Stadium on 8 November 2003 ended with a final score of **Arsenal 2–1 Tottenham Hotspur**.</div>
+    </article>
+    <article class="card" data-cat="factual_recall" data-text="how many assists did josé antonio reyes record during the 2003-04 premier league season? based on the provided passages, i can identify the following assists by josé antonio reyes in the 2003-04 premier league season:
+
+1. an assist for thierry henry&#x27;s goal against manchester city (2004-02-01) [source 5]
+2. an assist for thierry henry&#x27;s goal against manchester united (2004-03-28) [source 3]
+
+that gives a total of **2 assists** based on the information available in these passages. however, it is worth noting that the passages only cover a limited number of matches, so the actual total across the full season could be higher than what can be confirmed here.">
+      <header class="chead">
+        <span class="qid">q018</span>
+        <span class="badge">factual_recall</span>
+        <span class="toks">593 in · 144 out · 4138 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> How many assists did José Antonio Reyes record during the 2003-04 Premier League season?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 16.77 &nbsp;·&nbsp; dense 0.573 &nbsp;·&nbsp; rrf 0.0320</span></div>
+          <div class="ptext">Goals — Fulham 0, Arsenal 1 (2004-05-09, Premier League 2003-04). 1st goal, 8th minute: José Antonio Reyes Calderón (Fulham) finished with a right foot (from goal kick), xG 0.89.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 11.75 &nbsp;·&nbsp; dense 0.599 &nbsp;·&nbsp; rrf 0.0308</span></div>
+          <div class="ptext">Jose Antonio Reyes [Seville - Arsenal] Undisclosed fee</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 12.75 &nbsp;·&nbsp; dense 0.511 &nbsp;·&nbsp; rrf 0.0299</span></div>
+          <div class="ptext">Goals — Arsenal 1, Manchester United 1 (2004-03-28, Premier League 2003-04). 1st goal, 49th minute: Thierry Henry (Arsenal) finished with a right foot, xG 0.02. Assisted by José Antonio Reyes Calderón. 2nd goal, 85th minute: Louis Saha (Manchester United) finished with a left foot (from throw in), xG 0.31. Assisted by Ole Gunnar Solskjær.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 9.88 &nbsp;·&nbsp; dense 0.627 &nbsp;·&nbsp; rrf 0.0291</span></div>
+          <div class="ptext">But Jose Antonio Reyes volleyed his first Premiership goal after 49 minutes to extend Arsenal&#x27;s run to 36 games.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 11.05 &nbsp;·&nbsp; dense 0.534 &nbsp;·&nbsp; rrf 0.0290</span></div>
+          <div class="ptext">Goals — Arsenal 2, Manchester City 1 (2004-02-01, Premier League 2003-04). 1st goal, 36th minute: own goal by Michael Tarnat (Manchester City), credited to Arsenal. 2nd goal, 82nd minute: Thierry Henry (Arsenal) finished with a right foot (from throw in), xG 0.02. Assisted by José Antonio Reyes Calderón. 3rd goal, 88th minute: Nicolas Anelka (Manchester City) finished with a left foot (from free kick), xG 0.76. Assisted by Robbie Fowler.</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">Based on the provided passages, I can identify the following assists by José Antonio Reyes in the 2003-04 Premier League season:
+
+1. An assist for Thierry Henry&#x27;s goal against Manchester City (2004-02-01) [Source 5]
+2. An assist for Thierry Henry&#x27;s goal against Manchester United (2004-03-28) [Source 3]
+
+That gives a total of **2 assists** based on the information available in these passages. However, it is worth noting that the passages only cover a limited number of matches, so the actual total across the full season could be higher than what can be confirmed here.</div>
+    </article>
+    <article class="card" data-cat="factual_recall" data-text="which goalkeeper kept the most clean sheets for arsenal during the 2003-04 premier league season, and how many did he keep? based on the passages provided, i can see that arsenal kept at least 15 clean sheets during the 2003-04 premier league season [source 2], and that **jens lehmann** was signed as their goalkeeper in the 2003 close season [source 1]. however, the passages do not explicitly state how many clean sheets lehmann personally kept, nor do they confirm he was the goalkeeper responsible for all 15 clean sheets mentioned.
+
+therefore, while jens lehmann was arsenal&#x27;s goalkeeper that season, **the passages do not contain enough information to definitively confirm he kept all 15 clean sheets or to fully answer the question about the specific breakdown of clean sheets by goalkeeper.**">
+      <header class="chead">
+        <span class="qid">q019</span>
+        <span class="badge">factual_recall</span>
+        <span class="toks">628 in · 155 out · 4269 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> Which goalkeeper kept the most clean sheets for Arsenal during the 2003-04 Premier League season, and how many did he keep?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 15.09 &nbsp;·&nbsp; dense 0.549 &nbsp;·&nbsp; rrf 0.0269</span></div>
+          <div class="ptext">Arsenal, meanwhile, had only signed German goalkeeper Jens Lehmann in the 2003 close season, but French striker Thierry Henry was instrumental in Arsenal&#x27;s success. Away from the Premier League, Arsène Wenger&#x27;s team suffered disappointment in the cup competitions; they were knocked-out by League Cup eventual winners Middlesbrough in the semi-finals, lost their grip on the FA Cup (which they held for two consecutive seasons) after being defeated by eventual winners Manchester United in the semi-finals, and were knocked out of the Champions League quarter-finals by Chelsea 3–2 on aggregate. These blows in the FA Cup and Champions League came within a few days of each other, and it was thought that Arsenal might squander their lead of the Premier League for the second successive season, but Arsenal easily defeated Liverpool only days later.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 20.33 &nbsp;·&nbsp; dense 0.516 &nbsp;·&nbsp; rrf 0.0245</span></div>
+          <div class="ptext">While Arsenal&#x27;s attack, led by the award-laden Thierry Henry, has won most of the plaudits this season, it was their defence which was forced to excel here. And once again, it proved more than capable. This was their 15th clean sheet of the season, the eighth away from home and, but for a handful of efforts from distance, Fulham rarely threatened it despite all their attacking possession.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 13.92 &nbsp;·&nbsp; dense 0.510 &nbsp;·&nbsp; rrf 0.0221</span></div>
+          <div class="ptext">Wenger felt that, well though the goalkeeper had performed, &quot;he did not make any exceptional saves&quot;. True, much of what Van der Sar did was competent rather than colossal, but that first save was exceptional all the same.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 11.79 &nbsp;·&nbsp; dense 0.551 &nbsp;·&nbsp; rrf 0.0217</span></div>
+          <div class="ptext">The goals were fun for Wenger&#x27;s men and, in a period when the Arsenal defence is under stern review, it must have been agreeable to keep a clean sheet at this stadium for a fourth consecutive Premiership win. That satisfaction will be particularly fleeting, though, because of the sheer inadequacy of the opposition, who are beset by injuries.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 9.62 &nbsp;·&nbsp; dense 0.562 &nbsp;·&nbsp; rrf 0.0190</span></div>
+          <div class="ptext">His saves, particularly in the first half, did so much to frustrate Arsenal.</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">Based on the passages provided, I can see that Arsenal kept at least 15 clean sheets during the 2003-04 Premier League season [Source 2], and that **Jens Lehmann** was signed as their goalkeeper in the 2003 close season [Source 1]. However, the passages do not explicitly state how many clean sheets Lehmann personally kept, nor do they confirm he was the goalkeeper responsible for all 15 clean sheets mentioned.
+
+Therefore, while Jens Lehmann was Arsenal&#x27;s goalkeeper that season, **the passages do not contain enough information to definitively confirm he kept all 15 clean sheets or to fully answer the question about the specific breakdown of clean sheets by goalkeeper.**</div>
+    </article>
+    <article class="card" data-cat="factual_recall" data-text="in which match and at what minute did arsène wenger make his earliest substitution of the season? the passages provided do not contain any information about substitutions made by arsène wenger during the 2003-04 season, let alone details about the timing of specific substitutions or which was the earliest. i cannot answer this question based on the available sources.">
+      <header class="chead">
+        <span class="qid">q020</span>
+        <span class="badge">factual_recall</span>
+        <span class="toks">458 in · 59 out · 2224 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> In which match and at what minute did Arsène Wenger make his earliest substitution of the season?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 15.49 &nbsp;·&nbsp; dense 0.625 &nbsp;·&nbsp; rrf 0.0302</span></div>
+          <div class="ptext">Wenger said that at the start of this season he had &quot;never expected&quot; his team to be capable of such a feat, which they completed with a 2-1 defeat of Leicester City on Saturday - which was also the last Premiership match for the referee Paul Durkin.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 11.71 &nbsp;·&nbsp; dense 0.635 &nbsp;·&nbsp; rrf 0.0279</span></div>
+          <div class="ptext">Arsène Wenger won the Premier League Manager of the Year award. His team won 26 games, losing none and drawing 12 scoring 73 goals, conceding 26.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 11.24 &nbsp;·&nbsp; dense 0.666 &nbsp;·&nbsp; rrf 0.0278</span></div>
+          <div class="ptext">Arsène Wenger reflected on &#x27;one of the best displays of the season&#x27;. The only downside was an untimely injury to Jérémie Aliadière. In his first Premiership start at Highbury, the rakish striker put in a sparky appearance, to ensure he would have played a major role over the next few weeks. But the 20-year-old suffered medial ligament damage to the knee just before half-time.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 10.88 &nbsp;·&nbsp; dense 0.654 &nbsp;·&nbsp; rrf 0.0257</span></div>
+          <div class="ptext">Wenger was upset at the way his side let in a late goal.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 9.56 &nbsp;·&nbsp; dense 0.666 &nbsp;·&nbsp; rrf 0.0246</span></div>
+          <div class="ptext">Arsene Wenger paid tribute to his Arsenal side after they sealed the Premiership title at Tottenham.</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">The passages provided do not contain any information about substitutions made by Arsène Wenger during the 2003-04 season, let alone details about the timing of specific substitutions or which was the earliest. I cannot answer this question based on the available sources.</div>
+    </article>
+    <article class="card" data-cat="factual_recall" data-text="what was the most frequently used starting formation by arsenal during the 2003-04 premier league season? the passages provided do not contain any information about arsenal&#x27;s starting formations during the 2003-04 premier league season. while there are some mentions of individual players and team selections in specific matches, no passage describes or analyzes the formations arsenal used throughout the season.
+
+i cannot answer this question based solely on the information available in these passages.">
+      <header class="chead">
+        <span class="qid">q021</span>
+        <span class="badge">factual_recall</span>
+        <span class="toks">1037 in · 73 out · 3728 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> What was the most frequently used starting formation by Arsenal during the 2003-04 Premier League season?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 12.93 &nbsp;·&nbsp; dense 0.524 &nbsp;·&nbsp; rrf 0.0220</span></div>
+          <div class="ptext">* Football
+* Tottenham Hotspur
+* Arsenal
+* Premier League 2003-04
+* match reports</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 10.94 &nbsp;·&nbsp; dense 0.547 &nbsp;·&nbsp; rrf 0.0211</span></div>
+          <div class="ptext">Arsenal began November with a trip to Elland Road to face Leeds United. There were no changes to the team from the Charlton game; for Leeds, Pennant started against his parent club after being granted permission by Wenger. Arsenal&#x27;s victory by four goals to one was identical to the scoreline in the corresponding fixture of last season. In a match report for the *News of the World*, journalist Martin Samuel picked Henry as the man of the match and asserted Arsenal remained the team to beat. Attention soon turned to the North London derby, where Arsenal played Tottenham Hotspur on 8 November 2003. Tottenham had not beaten their rivals since November 1999 and their last win at Highbury had come a decade previously. Kanu was brought into the starting line-up to partner Henry, as Wiltord was ruled out with a calf strain. Arsenal conceded an early goal after Darren Anderton capitalised on a defensive mix-up, but they scored two late goals in what was described as &quot;another stuttering&quot; performance in *The Observer*. The result put Arsenal four points clear in first, albeit temporarily as Chelsea&#x27;s win at home to Newcastle United 24 hours later cut their gap to one point.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 10.09 &nbsp;·&nbsp; dense 0.610 &nbsp;·&nbsp; rrf 0.0196</span></div>
+          <div class="ptext">Arsenal did not play another game for a fortnight because of the international football break. On the resumption of club football, they played Birmingham City away from home. As suspensions came into action and there were injuries to first-team players, Wenger was forced to reshuffle his team. Clichy was handed his full debut and Pascal Cygan made his first start of the season, partnering Campbell. Ljungberg opened the scoring for Arsenal inside four minutes; further goals by Bergkamp and Pires ensured the team won their third straight match of November. By extending their unbeaten run from the start of the season to 13 league matches, Arsenal set a new Premier League record. They were then held by Fulham to a goalless draw who became the first team to deny Arsenal from scoring in 46 league matches at Highbury. *The Guardian* correspondent David Lacey summarised Arsenal&#x27;s football on the day as &quot;strong in the string section but short on percussion&quot; and noted they reverted to the pattern of scoring a perfect goal, instead of being efficient. Chelsea&#x27;s 1–0 win over Manchester United meant Arsenal moved down to second place on the final day of November.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 10.45 &nbsp;·&nbsp; dense 0.551 &nbsp;·&nbsp; rrf 0.0192</span></div>
+          <div class="ptext">Arsenal carried their good form into March; Henry and Pires scored in the defeat of Blackburn Rovers. It was a laboured performance from the league leaders, one which served a &quot;...reminder of the old maxim that championships are won by teams who can pick up points when they are not playing well.&quot; Arsenal then played Bolton Wanderers at home; Wenger made one change from the previous match – Bergkamp replaced Reyes upfront. The blustery conditions forced the game to be delayed by 15 minutes, approximately the same amount of time it took Pires to score Arsenal&#x27;s opener. By the 24th minute, it was 2–0: Henry&#x27;s cross found Bergkamp, who shot the ball past Jussi Jääskeläinen at the first attempt. Although Bolton&#x27;s performance improved after scoring just before half-time, the result was a ninth straight league win for Arsenal and kept them nine points clear at the top.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 11.35 &nbsp;·&nbsp; dense 0.502 &nbsp;·&nbsp; rrf 0.0186</span></div>
+          <div class="ptext">The **2003–04 FA Premier League** (known as the **FA Barclaycard Premiership**) was the 12th season of the Premier League. Arsenal were crowned champions ending the season without a single defeat – the first team ever to do so in a 38–game league season. Chelsea finished second to Arsenal.</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">The passages provided do not contain any information about Arsenal&#x27;s starting formations during the 2003-04 Premier League season. While there are some mentions of individual players and team selections in specific matches, no passage describes or analyzes the formations Arsenal used throughout the season.
+
+I cannot answer this question based solely on the information available in these passages.</div>
+    </article>
+    <article class="card" data-cat="reasoning" data-text="which starting eleven combination of arsenal players collectively scored the most goals together during the season? the passages provided do not contain sufficient information to answer this question. determining which starting eleven combination collectively scored the most goals together would require detailed match-by-match lineup data and individual goalscoring records for every arsenal player across all 38 premier league matches in the 2003-04 season.
+
+the passages only reference:
+- a goalless draw vs newcastle [source 2]
+- a goalless draw vs fulham [source 4]
+- a goalless draw vs manchester united [source 5]
+- goals by ljungberg, bergkamp, and pires in one specific match [source 3]
+- six players named in the pfa team of the year [source 1]
+
+this is far from the comprehensive lineup and goalscoring data needed to calculate which starting eleven combination collectively accumulated the most goals during the season. i cannot answer this question without inventing facts not present in the provided passages.">
+      <header class="chead">
+        <span class="qid">q022</span>
+        <span class="badge">reasoning</span>
+        <span class="toks">416 in · 204 out · 5019 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> Which starting eleven combination of Arsenal players collectively scored the most goals together during the season?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 14.02 &nbsp;·&nbsp; dense 0.619 &nbsp;·&nbsp; rrf 0.0292</span></div>
+          <div class="ptext">Arsenal had six players in the PFA&#x27;s Premiership Team of the Year, which also included Vieira, Robert Pires, Sol Campbell, Lauren and Ashley Cole.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 14.58 &nbsp;·&nbsp; dense 0.580 &nbsp;·&nbsp; rrf 0.0261</span></div>
+          <div class="ptext">Goals — Newcastle United 0, Arsenal 0 (2004-04-11, Premier League 2003-04). The match finished goalless; no goals were scored by either side.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 10.70 &nbsp;·&nbsp; dense 0.632 &nbsp;·&nbsp; rrf 0.0256</span></div>
+          <div class="ptext">Freddie Ljungberg, Dennis Bergkamp and Robert Pires scored as Arsenal extended their unbeaten run since the start of the season to 13 games - a new Premiership record.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 14.76 &nbsp;·&nbsp; dense 0.567 &nbsp;·&nbsp; rrf 0.0250</span></div>
+          <div class="ptext">Goals — Arsenal 0, Fulham 0 (2003-11-30, Premier League 2003-04). The match finished goalless; no goals were scored by either side.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 14.58 &nbsp;·&nbsp; dense 0.569 &nbsp;·&nbsp; rrf 0.0249</span></div>
+          <div class="ptext">Goals — Manchester United 0, Arsenal 0 (2003-09-21, Premier League 2003-04). The match finished goalless; no goals were scored by either side.</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">The passages provided do not contain sufficient information to answer this question. Determining which starting eleven combination collectively scored the most goals together would require detailed match-by-match lineup data and individual goalscoring records for every Arsenal player across all 38 Premier League matches in the 2003-04 season.
+
+The passages only reference:
+- A goalless draw vs Newcastle [Source 2]
+- A goalless draw vs Fulham [Source 4]
+- A goalless draw vs Manchester United [Source 5]
+- Goals by Ljungberg, Bergkamp, and Pires in one specific match [Source 3]
+- Six players named in the PFA Team of the Year [Source 1]
+
+This is far from the comprehensive lineup and goalscoring data needed to calculate which starting eleven combination collectively accumulated the most goals during the season. I cannot answer this question without inventing facts not present in the provided passages.</div>
+    </article>
+    <article class="card" data-cat="reasoning" data-text="which match was arsenal&#x27;s most dramatic comeback win, having conceded first and gone on to win? based on the available passages, there are a couple of instances mentioned where arsenal conceded first and went on to win, but the most dramatic comeback described is the **match against leicester city** in the final game of the league season, where arsenal &quot;conceded the opening goal, but turned the match around in the second half through goals from henry and vieira&quot; [source 5].
+
+however, source 3 also references a notably dramatic comeback, describing how **thierry henry inspired comebacks against close rivals liverpool and chelsea, including a hat-trick to seal a 4–2 win having been 2–1 down** [source 3], which by the scoreline suggests a more dramatic turnaround.
+
+the **liverpool away match** is also described as a comeback, with arsenal going &quot;a goal down after 11 minutes&quot; before equalising and then scoring a winner through pires [source 1].
+
+of these, the **chelsea match** — where arsenal came from 2–1 down to win 4–2, with henry scoring a hat-trick — appears to be the most dramatic comeback win described in the passages [source 3], given the larger deficit overcome and the high-scoring nature of the turnaround. however, the passages do not provide full match details for that game, so a more complete answer is limited by the available information.">
+      <header class="chead">
+        <span class="qid">q023</span>
+        <span class="badge">reasoning</span>
+        <span class="toks">877 in · 293 out · 6891 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> Which match was Arsenal&#x27;s most dramatic comeback win, having conceded first and gone on to win?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 9.50 &nbsp;·&nbsp; dense 0.642 &nbsp;·&nbsp; rrf 0.0261</span></div>
+          <div class="ptext">In their next match, Arsenal defeated Newcastle United by three goals to two; the winner was a penalty scored by Henry. Vieira suffered an injury during the game; this commenced a period of him being in and out of the side for two months. Arsenal then faced Liverpool on the first weekend of October at Anfield. In the absence of Vieira, Parlour was on duty as captain, while Campbell replaced Keown in defence. Aliadière was paired alongside Henry in attack. Arsenal went a goal down after 11 minutes, but equalised when Sami Hyypiä unintentionally diverted Edu&#x27;s header from an Arsenal free-kick. Pires scored the winner in the second half, which maintained the team&#x27;s lead at the top of the league table. *The Times* correspondent Oliver Kay described Arsenal&#x27;s comeback as &quot;spirited&quot; and noted a difference with the team, in comparison to the previous season:</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 5.81 &nbsp;·&nbsp; dense 0.700 &nbsp;·&nbsp; rrf 0.0247</span></div>
+          <div class="ptext">Arsenal were leading 1-0 at the time but conceded a late goal to drop two points and miss the chance to go back to the top of the Premiership.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 5.75 &nbsp;·&nbsp; dense 0.672 &nbsp;·&nbsp; rrf 0.0244</span></div>
+          <div class="ptext">In the end, Wenger led the North-London club to a first undefeated season, solidifying his managerial legacy and longevity to the Arsenal fanbase as they finished the season with 26 wins, 12 draws, 0 defeats, and 90 points, winning the title with an 11-point margin over Claudio Ranieri&#x27;s Chelsea. Thierry Henry proved decisive in the critical moments, inspiring comebacks against close rivals Liverpool and Chelsea, including a hat-trick to seal a 4–2 win having been 2–1 down.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 8.55 &nbsp;·&nbsp; dense 0.632 &nbsp;·&nbsp; rrf 0.0243</span></div>
+          <div class="ptext">Apart from a 21-minute period between Arsenal&#x27;s first and second goals, when they lacked rhythm and Leeds dominated without creating a notable chance, this was a one-sided affair. Arsenal produced some brilliant football, scored some excellent goals and had too much pace for a Leeds backline which defended dangerously high up the field.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 8.37 &nbsp;·&nbsp; dense 0.626 &nbsp;·&nbsp; rrf 0.0231</span></div>
+          <div class="ptext">In May, successive draws at home to Birmingham City and Portsmouth left Arsenal with 84 points from 36 games. Reyes scored the only goal of the match against Fulham; he profited from a mistake by goalkeeper Edwin van der Sar: &quot;The Dutchman tried to go past the Arsenal forward, but instead gifted possession and with it the easiest of open goals.&quot; Arsenal&#x27;s final game of the league season was against Leicester City. They conceded the opening goal, but turned the match around in the second half through goals from Henry and Vieira. With 26 wins, 12 draws and no defeats, the team became the first since Preston North End in 1888–89 to go through a league season undefeated. Reviewing the match and overall season, Amy Lawrence of *The Observer* wrote: &quot;Arsenal&#x27;s achievement may not make them &#x27;great&#x27; in everyone&#x27;s opinion – those who define greatness only by European Cups, back-to-back titles, and triple cartwheels on the way to every goal – but it is staggering in its own right.&quot;</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">Based on the available passages, there are a couple of instances mentioned where Arsenal conceded first and went on to win, but the most dramatic comeback described is the **match against Leicester City** in the final game of the league season, where Arsenal &quot;conceded the opening goal, but turned the match around in the second half through goals from Henry and Vieira&quot; [Source 5].
+
+However, Source 3 also references a notably dramatic comeback, describing how **Thierry Henry inspired comebacks against close rivals Liverpool and Chelsea, including a hat-trick to seal a 4–2 win having been 2–1 down** [Source 3], which by the scoreline suggests a more dramatic turnaround.
+
+The **Liverpool away match** is also described as a comeback, with Arsenal going &quot;a goal down after 11 minutes&quot; before equalising and then scoring a winner through Pires [Source 1].
+
+Of these, the **Chelsea match** — where Arsenal came from 2–1 down to win 4–2, with Henry scoring a hat-trick — appears to be the most dramatic comeback win described in the passages [Source 3], given the larger deficit overcome and the high-scoring nature of the turnaround. However, the passages do not provide full match details for that game, so a more complete answer is limited by the available information.</div>
+    </article>
+    <article class="card" data-cat="reasoning" data-text="which arsenal player completed the most successful passes into attacking positions during the season? the provided passages do not contain enough information to answer this question. the passages contain specific match report details about individual goals and plays (such as bergkamp&#x27;s passes leading to goals against chelsea, and pires initiating moves), but they do not include any **season-wide passing statistics** or data tracking successful passes into attacking positions across the full 2003-04 campaign. answering this question would require comprehensive event/statistical data that is not present in the retrieved passages.">
+      <header class="chead">
+        <span class="qid">q024</span>
+        <span class="badge">reasoning</span>
+        <span class="toks">817 in · 104 out · 3395 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> Which Arsenal player completed the most successful passes into attacking positions during the season?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 13.15 &nbsp;·&nbsp; dense 0.647 &nbsp;·&nbsp; rrf 0.0311</span></div>
+          <div class="ptext">While Arsenal&#x27;s attack, led by the award-laden Thierry Henry, has won most of the plaudits this season, it was their defence which was forced to excel here. And once again, it proved more than capable. This was their 15th clean sheet of the season, the eighth away from home and, but for a handful of efforts from distance, Fulham rarely threatened it despite all their attacking possession.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 12.49 &nbsp;·&nbsp; dense 0.635 &nbsp;·&nbsp; rrf 0.0301</span></div>
+          <div class="ptext">No one else in England quite devises goals like Arsenal&#x27;s second here. In the 35th minute, with Robert Pires as instigator, they were sweeping comfortable passes in midfield before Bergkamp snapped the move into ruthlessness with a ball beyond Stephen Kelly for Vieira to place the cut-back that Pires steered expertly into the corner of the net.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 10.52 &nbsp;·&nbsp; dense 0.634 &nbsp;·&nbsp; rrf 0.0252</span></div>
+          <div class="ptext">After Claude Makelele had been caught in possession by Robert Pires in the 15th minute, Bergkamp crafted the delicately curving pass from which Vieira equalised. Arsenal&#x27;s winner, six minutes later, saw Neil Sullivan miss a Henry corner that bounced off Gudjohnsen and left Edu to shoot into the net.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 9.52 &nbsp;·&nbsp; dense 0.622 &nbsp;·&nbsp; rrf 0.0222</span></div>
+          <div class="ptext">A Saturday lunchtime kick-off against Chelsea saw the return of Henry; he was absent in Arsenal&#x27;s FA Cup fifth round win against the same opposition. Arsenal found themselves a goal down after 27 seconds, but responded with an equaliser in the 15th minute – Bergkamp&#x27;s &quot;delicately curving pass&quot; found Vieira on the left side to shoot the ball past goalkeeper Neil Sullivan. The winner came six minutes later: Sullivan misjudged a corner taken by Henry, which allowed Edu to shoot into an empty net. Arsenal&#x27;s lead was now seven and it represented &quot;a stronger position than any they held last season&quot; according to Wenger. Touré&#x27;s transition into a defender was highlighted in *The Times* football supplement:</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 11.76 &nbsp;·&nbsp; dense 0.585 &nbsp;·&nbsp; rrf 0.0222</span></div>
+          <div class="ptext">Arsenal took the lead 12 minutes into the second half when the restless Henry, tired of running for passes that did not reach him and petty fouls by Blackburn defenders going unnoticed by the referee, made his own luck. Affronted by a blatant shirt tug by Martin Andresen that Wiley waved away while chugging along 40 yards behind the action, Henry made the most of his next challenge, winning a free-kick five yards outside the area when Short had done little more than stand his ground. The crowd booed, Andy Todd complained, Henry waited until the fuss had died down and beat Friedel with a clean strike into the left corner. &#x27;It wasn&#x27;t a free-kick and that poxy decision changed the game,&#x27; Graeme Souness said. &#x27;We were containing them up till then. Henry didn&#x27;t even ask for a free-kick, and that tells you everything.&#x27;</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">The provided passages do not contain enough information to answer this question. The passages contain specific match report details about individual goals and plays (such as Bergkamp&#x27;s passes leading to goals against Chelsea, and Pires initiating moves), but they do not include any **season-wide passing statistics** or data tracking successful passes into attacking positions across the full 2003-04 campaign. Answering this question would require comprehensive event/statistical data that is not present in the retrieved passages.</div>
+    </article>
+    <article class="card" data-cat="ambiguous" data-text="who was the fittest player in the arsenal squad during the 2003-04 season? the provided passages do not contain any information about which player was the &quot;fittest&quot; in arsenal&#x27;s 2003-04 squad. while the passages mention thierry henry winning various awards [source 2, source 5] and reference arsenal&#x27;s unbeaten season [source 1], none of them address player fitness levels. i cannot answer this question without inventing facts not supported by the passages.">
+      <header class="chead">
+        <span class="qid">q025</span>
+        <span class="badge">ambiguous</span>
+        <span class="toks">409 in · 87 out · 2771 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> Who was the fittest player in the Arsenal squad during the 2003-04 season?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 13.24 &nbsp;·&nbsp; dense 0.655 &nbsp;·&nbsp; rrf 0.0240</span></div>
+          <div class="ptext">Star striker and player of the season Thierry Henry said: &quot;I&#x27;ll keep it simple. In season 2003/04, a team went unbeaten in the league. That team is Arsenal.&quot;</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 16.26 &nbsp;·&nbsp; dense 0.570 &nbsp;·&nbsp; rrf 0.0234</span></div>
+          <div class="ptext">The PFA Players&#x27; Player of the Year award for 2004 was won by Thierry Henry of Arsenal for the second successive year.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 14.74 &nbsp;·&nbsp; dense 0.586 &nbsp;·&nbsp; rrf 0.0226</span></div>
+          <div class="ptext">Arsene Wenger has set his current squad the target of emulating the heroics of Arsenal&#x27;s &#x27;Invincibles&#x27; side.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 14.21 &nbsp;·&nbsp; dense 0.581 &nbsp;·&nbsp; rrf 0.0214</span></div>
+          <div class="ptext">Arsenal had great resources to call on in the fightback. The Chelsea manager Claudio Ranieri wonders about Wenger&#x27;s prospects of competing effectively on so many fronts with a mere &quot;14 players&quot;, yet the true size of the Arsenal squad is not so easy to ascertain.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 18.22 &nbsp;·&nbsp; dense 0.493 &nbsp;·&nbsp; rrf 0.0209</span></div>
+          <div class="ptext">Thierry Henry of Arsenal was named the PFA Fans&#x27; Player of the Year for the second consecutive year. Henry was the first player to win this award twice.</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">The provided passages do not contain any information about which player was the &quot;fittest&quot; in Arsenal&#x27;s 2003-04 squad. While the passages mention Thierry Henry winning various awards [Source 2, Source 5] and reference Arsenal&#x27;s unbeaten season [Source 1], none of them address player fitness levels. I cannot answer this question without inventing facts not supported by the passages.</div>
+    </article>
+    <article class="card" data-cat="ambiguous" data-text="how many matches did arsenal win when wenger changed his tactics during the game? the passages provided do not contain information about arsenal winning matches specifically as a result of wenger changing tactics during a game. while the passages cover various aspects of arsenal&#x27;s 2003-04 season — including match results, unbeaten records, and final standings — none of them address mid-game tactical changes by wenger and their outcomes.
+
+i cannot answer this question based on the available passages.">
+      <header class="chead">
+        <span class="qid">q026</span>
+        <span class="badge">ambiguous</span>
+        <span class="toks">916 in · 87 out · 3159 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> How many matches did Arsenal win when Wenger changed his tactics during the game?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 10.53 &nbsp;·&nbsp; dense 0.678 &nbsp;·&nbsp; rrf 0.0285</span></div>
+          <div class="ptext">Wenger has now won three league titles in his seven years at Arsenal, becoming the first Highbury manager to win a hat-trick of titles.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 9.76 &nbsp;·&nbsp; dense 0.666 &nbsp;·&nbsp; rrf 0.0268</span></div>
+          <div class="ptext">Arsenal did not play another game for a fortnight because of the international football break. On the resumption of club football, they played Birmingham City away from home. As suspensions came into action and there were injuries to first-team players, Wenger was forced to reshuffle his team. Clichy was handed his full debut and Pascal Cygan made his first start of the season, partnering Campbell. Ljungberg opened the scoring for Arsenal inside four minutes; further goals by Bergkamp and Pires ensured the team won their third straight match of November. By extending their unbeaten run from the start of the season to 13 league matches, Arsenal set a new Premier League record. They were then held by Fulham to a goalless draw who became the first team to deny Arsenal from scoring in 46 league matches at Highbury. *The Guardian* correspondent David Lacey summarised Arsenal&#x27;s football on the day as &quot;strong in the string section but short on percussion&quot; and noted they reverted to the pattern of scoring a perfect goal, instead of being efficient. Chelsea&#x27;s 1–0 win over Manchester United meant Arsenal moved down to second place on the final day of November.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 9.41 &nbsp;·&nbsp; dense 0.668 &nbsp;·&nbsp; rrf 0.0263</span></div>
+          <div class="ptext">Arsenal are 10 points ahead of Chelsea and 11 ahead of Manchester United, the favourites at the start of the season. Frustration comes for Wenger in a special form, with dissatisfaction that his team did not make a more sustained bid for the Champions League. He has less to worry about than his counterparts at Old Trafford and Stamford Bridge, whoever the latter may eventually prove to be.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 8.15 &nbsp;·&nbsp; dense 0.714 &nbsp;·&nbsp; rrf 0.0254</span></div>
+          <div class="ptext">In the end, Wenger led the North-London club to a first undefeated season, solidifying his managerial legacy and longevity to the Arsenal fanbase as they finished the season with 26 wins, 12 draws, 0 defeats, and 90 points, winning the title with an 11-point margin over Claudio Ranieri&#x27;s Chelsea. Thierry Henry proved decisive in the critical moments, inspiring comebacks against close rivals Liverpool and Chelsea, including a hat-trick to seal a 4–2 win having been 2–1 down.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 11.17 &nbsp;·&nbsp; dense 0.597 &nbsp;·&nbsp; rrf 0.0236</span></div>
+          <div class="ptext">Arsenal took the lead 12 minutes into the second half when the restless Henry, tired of running for passes that did not reach him and petty fouls by Blackburn defenders going unnoticed by the referee, made his own luck. Affronted by a blatant shirt tug by Martin Andresen that Wiley waved away while chugging along 40 yards behind the action, Henry made the most of his next challenge, winning a free-kick five yards outside the area when Short had done little more than stand his ground. The crowd booed, Andy Todd complained, Henry waited until the fuss had died down and beat Friedel with a clean strike into the left corner. &#x27;It wasn&#x27;t a free-kick and that poxy decision changed the game,&#x27; Graeme Souness said. &#x27;We were containing them up till then. Henry didn&#x27;t even ask for a free-kick, and that tells you everything.&#x27;</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">The passages provided do not contain information about Arsenal winning matches specifically as a result of Wenger changing tactics during a game. While the passages cover various aspects of Arsenal&#x27;s 2003-04 season — including match results, unbeaten records, and final standings — none of them address mid-game tactical changes by Wenger and their outcomes.
+
+I cannot answer this question based on the available passages.</div>
+    </article>
+    <article class="card" data-cat="comparison" data-text="how many goals did arsenal&#x27;s defenders score compared to their strikers during the season? the passages provided do not contain sufficient information to answer this question. while there are mentions of individual goals scored by players like henry, pires, bergkamp, and vieira in specific matches, the passages do not provide a comprehensive breakdown of goals scored by arsenal&#x27;s defenders versus their strikers across the entire 2003-04 season. to answer this question accurately, a complete season-wide goal tally categorized by playing position would be needed, which is not present in the available sources.">
+      <header class="chead">
+        <span class="qid">q027</span>
+        <span class="badge">comparison</span>
+        <span class="toks">753 in · 108 out · 3135 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> How many goals did Arsenal&#x27;s defenders score compared to their strikers during the season?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 9.68 &nbsp;·&nbsp; dense 0.626 &nbsp;·&nbsp; rrf 0.0256</span></div>
+          <div class="ptext">A similar score this time would have been a fair reflection of Arsenal&#x27;s superiority.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 7.17 &nbsp;·&nbsp; dense 0.660 &nbsp;·&nbsp; rrf 0.0231</span></div>
+          <div class="ptext">Arsenal carried their good form into March; Henry and Pires scored in the defeat of Blackburn Rovers. It was a laboured performance from the league leaders, one which served a &quot;...reminder of the old maxim that championships are won by teams who can pick up points when they are not playing well.&quot; Arsenal then played Bolton Wanderers at home; Wenger made one change from the previous match – Bergkamp replaced Reyes upfront. The blustery conditions forced the game to be delayed by 15 minutes, approximately the same amount of time it took Pires to score Arsenal&#x27;s opener. By the 24th minute, it was 2–0: Henry&#x27;s cross found Bergkamp, who shot the ball past Jussi Jääskeläinen at the first attempt. Although Bolton&#x27;s performance improved after scoring just before half-time, the result was a ninth straight league win for Arsenal and kept them nine points clear at the top.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 7.86 &nbsp;·&nbsp; dense 0.624 &nbsp;·&nbsp; rrf 0.0214</span></div>
+          <div class="ptext">No one else in England quite devises goals like Arsenal&#x27;s second here. In the 35th minute, with Robert Pires as instigator, they were sweeping comfortable passes in midfield before Bergkamp snapped the move into ruthlessness with a ball beyond Stephen Kelly for Vieira to place the cut-back that Pires steered expertly into the corner of the net.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">statsbomb</span>
+          <span class="scores">bm25 7.22 &nbsp;·&nbsp; dense 0.637 &nbsp;·&nbsp; rrf 0.0211</span></div>
+          <div class="ptext">Goals — Arsenal 0, Birmingham City 0 (2004-05-01, Premier League 2003-04). The match finished goalless; no goals were scored by either side.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 8.77 &nbsp;·&nbsp; dense 0.610 &nbsp;·&nbsp; rrf 0.0206</span></div>
+          <div class="ptext">In their next match, Arsenal defeated Newcastle United by three goals to two; the winner was a penalty scored by Henry. Vieira suffered an injury during the game; this commenced a period of him being in and out of the side for two months. Arsenal then faced Liverpool on the first weekend of October at Anfield. In the absence of Vieira, Parlour was on duty as captain, while Campbell replaced Keown in defence. Aliadière was paired alongside Henry in attack. Arsenal went a goal down after 11 minutes, but equalised when Sami Hyypiä unintentionally diverted Edu&#x27;s header from an Arsenal free-kick. Pires scored the winner in the second half, which maintained the team&#x27;s lead at the top of the league table. *The Times* correspondent Oliver Kay described Arsenal&#x27;s comeback as &quot;spirited&quot; and noted a difference with the team, in comparison to the previous season:</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">The passages provided do not contain sufficient information to answer this question. While there are mentions of individual goals scored by players like Henry, Pires, Bergkamp, and Vieira in specific matches, the passages do not provide a comprehensive breakdown of goals scored by Arsenal&#x27;s defenders versus their strikers across the entire 2003-04 season. To answer this question accurately, a complete season-wide goal tally categorized by playing position would be needed, which is not present in the available sources.</div>
+    </article>
+    <article class="card" data-cat="ambiguous" data-text="which arsenal striker had the best goal-to-chances ratio during the 2003-04 season? the passages do not contain enough information to answer this question. while thierry henry is prominently mentioned as arsenal&#x27;s key striker and is described as &quot;the best striker in the world&quot; [source 1] and &quot;instrumental in arsenal&#x27;s success&quot; [source 3], none of the passages provide statistical data on goal-to-chances ratios for any arsenal players during the 2003-04 season. answering this question accurately would require detailed shot and chance conversion data that is not present in the retrieved passages.">
+      <header class="chead">
+        <span class="qid">q028</span>
+        <span class="badge">ambiguous</span>
+        <span class="toks">757 in · 111 out · 3911 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> Which Arsenal striker had the best goal-to-chances ratio during the 2003-04 season?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 11.61 &nbsp;·&nbsp; dense 0.665 &nbsp;·&nbsp; rrf 0.0276</span></div>
+          <div class="ptext">Wenger afterwards called Henry the best striker in the world. Although the manager admitted to a lack of objectivity, it was hard to argue. Henry&#x27;s speed will probably give the hapless Michael Duberry nightmares as he showed finishing excellence and an awareness of offside to match. One of his goals came from a confidently chipped penalty and he was inches away from a fifth.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 9.95 &nbsp;·&nbsp; dense 0.651 &nbsp;·&nbsp; rrf 0.0214</span></div>
+          <div class="ptext">Star striker and player of the season Thierry Henry said: &quot;I&#x27;ll keep it simple. In season 2003/04, a team went unbeaten in the league. That team is Arsenal.&quot;</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 9.20 &nbsp;·&nbsp; dense 0.662 &nbsp;·&nbsp; rrf 0.0213</span></div>
+          <div class="ptext">Arsenal, meanwhile, had only signed German goalkeeper Jens Lehmann in the 2003 close season, but French striker Thierry Henry was instrumental in Arsenal&#x27;s success. Away from the Premier League, Arsène Wenger&#x27;s team suffered disappointment in the cup competitions; they were knocked-out by League Cup eventual winners Middlesbrough in the semi-finals, lost their grip on the FA Cup (which they held for two consecutive seasons) after being defeated by eventual winners Manchester United in the semi-finals, and were knocked out of the Champions League quarter-finals by Chelsea 3–2 on aggregate. These blows in the FA Cup and Champions League came within a few days of each other, and it was thought that Arsenal might squander their lead of the Premier League for the second successive season, but Arsenal easily defeated Liverpool only days later.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 8.77 &nbsp;·&nbsp; dense 0.659 &nbsp;·&nbsp; rrf 0.0203</span></div>
+          <div class="ptext">Arsenal remained unbeaten throughout February, winning all five matches. In a home match against Manchester City, Reyes made his first appearance for the club, coming on as a substitute in the second half. He had no part in the winning goal, a &quot;crunching, beautifully judged 25-yarder&quot; scored by Henry. Arsenal recorded an away win at Wolverhampton Wanderers on 7 February 2004, their 24th league match, which bettered a club record of games unbeaten from the start of the season (originally held by George Graham&#x27;s team of 1990–91). Wenger in his post-match press conference played down the record, and said of the unbeaten run: &quot;You need a little bit of luck and mental qualities.&quot; Henry reached a personal landmark against Southampton three days later, scoring his 100th and 101st Premier League goals. The victory moved Arsenal five points clear at the top, although they had played one more game than Manchester United.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 11.46 &nbsp;·&nbsp; dense 0.590 &nbsp;·&nbsp; rrf 0.0196</span></div>
+          <div class="ptext">In Patrick Vieira, Thierry Henry and Robert Pires, Arsenal have the best three players in the Premiership.</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">The passages do not contain enough information to answer this question. While Thierry Henry is prominently mentioned as Arsenal&#x27;s key striker and is described as &quot;the best striker in the world&quot; [Source 1] and &quot;instrumental in Arsenal&#x27;s success&quot; [Source 3], none of the passages provide statistical data on goal-to-chances ratios for any Arsenal players during the 2003-04 season. Answering this question accurately would require detailed shot and chance conversion data that is not present in the retrieved passages.</div>
+    </article>
+    <article class="card" data-cat="ambiguous" data-text="what were arsène wenger&#x27;s substitution patterns in arsenal&#x27;s matches against chelsea, manchester united, and tottenham? based on the available passages, i can only provide **limited information** about wenger&#x27;s substitution patterns:
+
+**against tottenham**, [source 5] notes that wenger waited **a full hour before sending on dennis bergkamp** as a substitute, which the report describes as a surprise given that arsenal were throwing everything forward in search of a goal against a solid spurs defence.
+
+however, the passages **do not contain any information** about wenger&#x27;s substitution patterns in matches against **chelsea** or **manchester united**. i cannot provide details about those games without risking inventing facts not supported by the sources.">
+      <header class="chead">
+        <span class="qid">q029</span>
+        <span class="badge">ambiguous</span>
+        <span class="toks">505 in · 139 out · 4252 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> What were Arsène Wenger&#x27;s substitution patterns in Arsenal&#x27;s matches against Chelsea, Manchester United, and Tottenham?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 7.01 &nbsp;·&nbsp; dense 0.683 &nbsp;·&nbsp; rrf 0.0261</span></div>
+          <div class="ptext">Arsenal were reduced to pushing men into the penalty area indiscriminately, where they battled grimily for crosses as if they were journeymen pros. Wenger&#x27;s side are not much use at that kind of thing and he has never had any interest in adding a target man to his squad.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 8.24 &nbsp;·&nbsp; dense 0.623 &nbsp;·&nbsp; rrf 0.0255</span></div>
+          <div class="ptext">Arsenal were playing their fourth game in eight days and took longer to settle, but Henry gradually brought Wenger&#x27;s side into the match.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 9.36 &nbsp;·&nbsp; dense 0.606 &nbsp;·&nbsp; rrf 0.0254</span></div>
+          <div class="ptext">The 19-point gap between the Gunners and the top two, Manchester City and Manchester United, will be of concern to Wenger as he prepares for next season.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 6.47 &nbsp;·&nbsp; dense 0.665 &nbsp;·&nbsp; rrf 0.0243</span></div>
+          <div class="ptext">Last night he packed his midfield and also employed a back four to nullify the width of Arsenal&#x27;s attacking. Even if that scheme would never be a perfect success, it did constrain Wenger&#x27;s team after their effervescent opening passage.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 9.18 &nbsp;·&nbsp; dense 0.570 &nbsp;·&nbsp; rrf 0.0218</span></div>
+          <div class="ptext">Taricco picked up his expected booking at the start of the second half for a foul on Freddie Ljungberg, but while they kept in control of their tempers Spurs were doing a good job of limiting Arsenal&#x27;s attacking opportunities. For the second time in a week Arsenal were throwing everything forward in search of a goal, and their efforts yielded so little reward against a solid defence it was a surprise Arsène Wenger waited for an hour to send on Dennis Bergkamp.</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">Based on the available passages, I can only provide **limited information** about Wenger&#x27;s substitution patterns:
+
+**Against Tottenham**, [Source 5] notes that Wenger waited **a full hour before sending on Dennis Bergkamp** as a substitute, which the report describes as a surprise given that Arsenal were throwing everything forward in search of a goal against a solid Spurs defence.
+
+However, the passages **do not contain any information** about Wenger&#x27;s substitution patterns in matches against **Chelsea** or **Manchester United**. I cannot provide details about those games without risking inventing facts not supported by the sources.</div>
+    </article>
+    <article class="card" data-cat="out_of_corpus" data-text="how many season tickets were sold for arsenal&#x27;s home matches during the 2003-04 season? the passages provided do not contain any information about season ticket sales for arsenal&#x27;s home matches during the 2003-04 season. i cannot answer this question based on the available sources.">
+      <header class="chead">
+        <span class="qid">q030</span>
+        <span class="badge">out_of_corpus</span>
+        <span class="toks">406 in · 41 out · 1834 ms</span>
+      </header>
+      <div class="query"><strong>Q:</strong> How many season tickets were sold for Arsenal&#x27;s home matches during the 2003-04 season?</div>
+      <div class="seclabel">Retrieved passages (k=5)</div>
+      
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 1]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 8.16 &nbsp;·&nbsp; dense 0.655 &nbsp;·&nbsp; rrf 0.0263</span></div>
+          <div class="ptext">* Football
+* Portsmouth
+* Arsenal
+* FA Cup 2003-04
+* match reports</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 2]</span>
+          <span class="stype">bbc_report</span>
+          <span class="scores">bm25 8.77 &nbsp;·&nbsp; dense 0.612 &nbsp;·&nbsp; rrf 0.0240</span></div>
+          <div class="ptext">Arsenal moved to within two games of an unbeaten Premiership season as they were pushed to the limit by Portsmouth.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 3]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 10.82 &nbsp;·&nbsp; dense 0.549 &nbsp;·&nbsp; rrf 0.0223</span></div>
+          <div class="ptext">For Arsène Wenger records are not ends in themselves, unless they guarantee trophies. They are mere markers along the season&#x27;s road. And the road is hard - so many games, so much for Arsenal&#x27;s manager to ponder.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 4]</span>
+          <span class="stype">wikipedia</span>
+          <span class="scores">bm25 9.17 &nbsp;·&nbsp; dense 0.583 &nbsp;·&nbsp; rrf 0.0221</span></div>
+          <div class="ptext">The **2003–04 FA Premier League** (known as the **FA Barclaycard Premiership**) was the 12th season of the Premier League. Arsenal were crowned champions ending the season without a single defeat – the first team ever to do so in a 38–game league season. Chelsea finished second to Arsenal.</div>
+        </div>
+        <div class="passage">
+          <div class="pmeta"><span class="rank">[Source 5]</span>
+          <span class="stype">guardian_report</span>
+          <span class="scores">bm25 8.04 &nbsp;·&nbsp; dense 0.605 &nbsp;·&nbsp; rrf 0.0221</span></div>
+          <div class="ptext">* Football
+* Tottenham Hotspur
+* Arsenal
+* Premier League 2003-04
+* match reports</div>
+        </div>
+      <div class="seclabel">Response</div>
+      <div class="response">The passages provided do not contain any information about season ticket sales for Arsenal&#x27;s home matches during the 2003-04 season. I cannot answer this question based on the available sources.</div>
+    </article></main>
+<script>
+ let curCat='';
+ function apply(){
+   const q=document.getElementById('q').value.toLowerCase();
+   let n=0;
+   document.querySelectorAll('.card').forEach(c=>{
+     const okc=!curCat||c.dataset.cat===curCat;
+     const okq=!q||c.dataset.text.includes(q);
+     const show=okc&&okq; c.style.display=show?'':'none'; if(show)n++;
+   });
+   document.getElementById('count').textContent=n+' shown';
+ }
+ function filt(btn,c){curCat=c;document.querySelectorAll('.fbtn').forEach(b=>b.classList.remove('on'));btn.classList.add('on');apply();}
+ function search(){apply();}
+ apply();
+</script></body></html>

@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "soccer-eval-lab"
+version = "0.1.0"
+description = "Error-analysis-first eval harness around a v0 RAG over Arsenal 2003-04."
+requires-python = ">=3.11"
+
+dependencies = [
+    # Anthropic SDK — calls Claude over HTTP. The model itself lives in
+    # Anthropic's cloud; this library just makes the request convenient.
+    "anthropic>=0.40.0",
+
+    # fastembed — runs all-MiniLM-L6-v2 via ONNX Runtime (no PyTorch required, ~30MB download)
+    # locally on CPU. Turns text into vectors for semantic retrieval.
+    "fastembed>=0.3.0",
+
+    # rank-bm25 — pure-Python BM25 implementation. Lexical (exact-word)
+    # retrieval. Pairs with embeddings for hybrid retrieval.
+    "rank-bm25>=0.2.2",
+
+    # requests + beautifulsoup4 — fetch and parse Wikipedia and
+    # BBC/Guardian archive pages.
+    "requests>=2.32.0",
+    "beautifulsoup4>=4.12.0",
+
+    # markdownify — converts the HTML returned by the MediaWiki API into
+    # markdown. We strip Wikipedia chrome (edit links, references, navboxes)
+    # with BeautifulSoup first, then markdownify the clean HTML. Output
+    # feeds the chunker downstream.
+    "markdownify>=0.13.0",
+
+    # python-dotenv — loads ANTHROPIC_API_KEY from a local .env file
+    # so the key never gets hardcoded into source.
+    "python-dotenv>=1.0.0",
+
+    # pydantic — typed schemas for Query, Trace, EvalCase, etc.
+    # Catches schema drift at runtime rather than letting it silently
+    # corrupt the eval pipeline.
+    "pydantic>=2.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

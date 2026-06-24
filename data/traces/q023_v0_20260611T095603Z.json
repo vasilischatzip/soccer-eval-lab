@@ -1,0 +1,67 @@
+{
+  "trace_id": "q023_v0_20260611T095603Z",
+  "query_id": "q023",
+  "query_text": "Which match was Arsenal's most dramatic comeback win, having conceded first and gone on to win?",
+  "system_version": "v0",
+  "timestamp": "20260611T095603Z",
+  "retrieved_passages": [
+    {
+      "chunk_id": "wikipedia_narrative_August-October_04",
+      "source_type": "wikipedia",
+      "match_id": null,
+      "text": "In their next match, Arsenal defeated Newcastle United by three goals to two; the winner was a penalty scored by Henry. Vieira suffered an injury during the game; this commenced a period of him being in and out of the side for two months. Arsenal then faced Liverpool on the first weekend of October at Anfield. In the absence of Vieira, Parlour was on duty as captain, while Campbell replaced Keown in defence. Aliadière was paired alongside Henry in attack. Arsenal went a goal down after 11 minutes, but equalised when Sami Hyypiä unintentionally diverted Edu's header from an Arsenal free-kick. Pires scored the winner in the second half, which maintained the team's lead at the top of the league table. *The Times* correspondent Oliver Kay described Arsenal's comeback as \"spirited\" and noted a difference with the team, in comparison to the previous season:",
+      "bm25_score": 9.501371601973188,
+      "dense_score": 0.6419779062271118,
+      "rrf_score": 0.026050420168067225,
+      "rank": 1
+    },
+    {
+      "chunk_id": "bbc_sport2_hi_football_teams_a_arsenal_3296599_002",
+      "source_type": "bbc_report",
+      "match_id": null,
+      "text": "Arsenal were leading 1-0 at the time but conceded a late goal to drop two points and miss the chance to go back to the top of the Premiership.",
+      "bm25_score": 5.8073963752405655,
+      "dense_score": 0.7001702785491943,
+      "rrf_score": 0.024726775956284155,
+      "rank": 2
+    },
+    {
+      "chunk_id": "wikipedia_fa_premier_league_003",
+      "source_type": "wikipedia",
+      "match_id": null,
+      "text": "In the end, Wenger led the North-London club to a first undefeated season, solidifying his managerial legacy and longevity to the Arsenal fanbase as they finished the season with 26 wins, 12 draws, 0 defeats, and 90 points, winning the title with an 11-point margin over Claudio Ranieri's Chelsea. Thierry Henry proved decisive in the critical moments, inspiring comebacks against close rivals Liverpool and Chelsea, including a hat-trick to seal a 4–2 win having been 2–1 down.",
+      "bm25_score": 5.751086993395635,
+      "dense_score": 0.671894371509552,
+      "rrf_score": 0.02439349506798187,
+      "rank": 3
+    },
+    {
+      "chunk_id": "guardian_football_2004_apr_17_match_sport_005",
+      "source_type": "guardian_report",
+      "match_id": "3749453",
+      "text": "Apart from a 21-minute period between Arsenal's first and second goals, when they lacked rhythm and Leeds dominated without creating a notable chance, this was a one-sided affair. Arsenal produced some brilliant football, scored some excellent goals and had too much pace for a Leeds backline which defended dangerously high up the field.",
+      "bm25_score": 8.554396155235073,
+      "dense_score": 0.6319714188575745,
+      "rrf_score": 0.024336928009326728,
+      "rank": 4
+    },
+    {
+      "chunk_id": "wikipedia_narrative_March-May_05",
+      "source_type": "wikipedia",
+      "match_id": null,
+      "text": "In May, successive draws at home to Birmingham City and Portsmouth left Arsenal with 84 points from 36 games. Reyes scored the only goal of the match against Fulham; he profited from a mistake by goalkeeper Edwin van der Sar: \"The Dutchman tried to go past the Arsenal forward, but instead gifted possession and with it the easiest of open goals.\" Arsenal's final game of the league season was against Leicester City. They conceded the opening goal, but turned the match around in the second half through goals from Henry and Vieira. With 26 wins, 12 draws and no defeats, the team became the first since Preston North End in 1888–89 to go through a league season undefeated. Reviewing the match and overall season, Amy Lawrence of *The Observer* wrote: \"Arsenal's achievement may not make them 'great' in everyone's opinion – those who define greatness only by European Cups, back-to-back titles, and triple cartwheels on the way to every goal – but it is staggering in its own right.\"",
+      "bm25_score": 8.374558580615348,
+      "dense_score": 0.6262830495834351,
+      "rrf_score": 0.02312889812889813,
+      "rank": 5
+    }
+  ],
+  "retrieval_k": 5,
+  "prompt_text": "Passages:\n\n[Source 1] (wikipedia)\nIn their next match, Arsenal defeated Newcastle United by three goals to two; the winner was a penalty scored by Henry. Vieira suffered an injury during the game; this commenced a period of him being in and out of the side for two months. Arsenal then faced Liverpool on the first weekend of October at Anfield. In the absence of Vieira, Parlour was on duty as captain, while Campbell replaced Keown in defence. Aliadière was paired alongside Henry in attack. Arsenal went a goal down after 11 minutes, but equalised when Sami Hyypiä unintentionally diverted Edu's header from an Arsenal free-kick. Pires scored the winner in the second half, which maintained the team's lead at the top of the league table. *The Times* correspondent Oliver Kay described Arsenal's comeback as \"spirited\" and noted a difference with the team, in comparison to the previous season:\n\n[Source 2] (bbc_report)\nArsenal were leading 1-0 at the time but conceded a late goal to drop two points and miss the chance to go back to the top of the Premiership.\n\n[Source 3] (wikipedia)\nIn the end, Wenger led the North-London club to a first undefeated season, solidifying his managerial legacy and longevity to the Arsenal fanbase as they finished the season with 26 wins, 12 draws, 0 defeats, and 90 points, winning the title with an 11-point margin over Claudio Ranieri's Chelsea. Thierry Henry proved decisive in the critical moments, inspiring comebacks against close rivals Liverpool and Chelsea, including a hat-trick to seal a 4–2 win having been 2–1 down.\n\n[Source 4] (guardian_report)\nApart from a 21-minute period between Arsenal's first and second goals, when they lacked rhythm and Leeds dominated without creating a notable chance, this was a one-sided affair. Arsenal produced some brilliant football, scored some excellent goals and had too much pace for a Leeds backline which defended dangerously high up the field.\n\n[Source 5] (wikipedia)\nIn May, successive draws at home to Birmingham City and Portsmouth left Arsenal with 84 points from 36 games. Reyes scored the only goal of the match against Fulham; he profited from a mistake by goalkeeper Edwin van der Sar: \"The Dutchman tried to go past the Arsenal forward, but instead gifted possession and with it the easiest of open goals.\" Arsenal's final game of the league season was against Leicester City. They conceded the opening goal, but turned the match around in the second half through goals from Henry and Vieira. With 26 wins, 12 draws and no defeats, the team became the first since Preston North End in 1888–89 to go through a league season undefeated. Reviewing the match and overall season, Amy Lawrence of *The Observer* wrote: \"Arsenal's achievement may not make them 'great' in everyone's opinion – those who define greatness only by European Cups, back-to-back titles, and triple cartwheels on the way to every goal – but it is staggering in its own right.\"\n\nQuestion: Which match was Arsenal's most dramatic comeback win, having conceded first and gone on to win?",
+  "response_text": "Based on the available passages, there are a couple of instances mentioned where Arsenal conceded first and went on to win, but the most dramatic comeback described is the **match against Leicester City** in the final game of the league season, where Arsenal \"conceded the opening goal, but turned the match around in the second half through goals from Henry and Vieira\" [Source 5].\n\nHowever, Source 3 also references a notably dramatic comeback, describing how **Thierry Henry inspired comebacks against close rivals Liverpool and Chelsea, including a hat-trick to seal a 4–2 win having been 2–1 down** [Source 3], which by the scoreline suggests a more dramatic turnaround.\n\nThe **Liverpool away match** is also described as a comeback, with Arsenal going \"a goal down after 11 minutes\" before equalising and then scoring a winner through Pires [Source 1].\n\nOf these, the **Chelsea match** — where Arsenal came from 2–1 down to win 4–2, with Henry scoring a hat-trick — appears to be the most dramatic comeback win described in the passages [Source 3], given the larger deficit overcome and the high-scoring nature of the turnaround. However, the passages do not provide full match details for that game, so a more complete answer is limited by the available information.",
+  "model": "claude-sonnet-4-6",
+  "input_tokens": 877,
+  "output_tokens": 293,
+  "latency_ms": 6891.205072402954,
+  "error": null
+}

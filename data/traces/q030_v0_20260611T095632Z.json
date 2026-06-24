@@ -1,0 +1,67 @@
+{
+  "trace_id": "q030_v0_20260611T095632Z",
+  "query_id": "q030",
+  "query_text": "How many season tickets were sold for Arsenal's home matches during the 2003-04 season?",
+  "system_version": "v0",
+  "timestamp": "20260611T095632Z",
+  "retrieved_passages": [
+    {
+      "chunk_id": "guardian_football_2004_mar_08_match_portsmouth_014",
+      "source_type": "guardian_report",
+      "match_id": null,
+      "text": "* Football\n* Portsmouth\n* Arsenal\n* FA Cup 2003-04\n* match reports",
+      "bm25_score": 8.16284345376611,
+      "dense_score": 0.6553994417190552,
+      "rrf_score": 0.026289682539682536,
+      "rank": 1
+    },
+    {
+      "chunk_id": "bbc_sport1_hi_football_eng_prem_3663945_000",
+      "source_type": "bbc_report",
+      "match_id": "3749274",
+      "text": "Arsenal moved to within two games of an unbeaten Premiership season as they were pushed to the limit by Portsmouth.",
+      "bm25_score": 8.770313710007027,
+      "dense_score": 0.6119154691696167,
+      "rrf_score": 0.02402186421173763,
+      "rank": 2
+    },
+    {
+      "chunk_id": "guardian_football_2004_feb_09_match_sport2_000",
+      "source_type": "guardian_report",
+      "match_id": null,
+      "text": "For Arsène Wenger records are not ends in themselves, unless they guarantee trophies. They are mere markers along the season's road. And the road is hard - so many games, so much for Arsenal's manager to ponder.",
+      "bm25_score": 10.81959906134918,
+      "dense_score": 0.5491717457771301,
+      "rrf_score": 0.022278314310798946,
+      "rank": 3
+    },
+    {
+      "chunk_id": "wikipedia_fa_premier_league_000",
+      "source_type": "wikipedia",
+      "match_id": null,
+      "text": "The **2003–04 FA Premier League** (known as the **FA Barclaycard Premiership**) was the 12th season of the Premier League. Arsenal were crowned champions ending the season without a single defeat – the first team ever to do so in a 38–game league season. Chelsea finished second to Arsenal.",
+      "bm25_score": 9.174848593870239,
+      "dense_score": 0.5827934741973877,
+      "rrf_score": 0.02214960058097313,
+      "rank": 4
+    },
+    {
+      "chunk_id": "guardian_football_2004_apr_26_match_tottenhamhotspur_018",
+      "source_type": "guardian_report",
+      "match_id": "3749068",
+      "text": "* Football\n* Tottenham Hotspur\n* Arsenal\n* Premier League 2003-04\n* match reports",
+      "bm25_score": 8.03578082081172,
+      "dense_score": 0.6050410270690918,
+      "rrf_score": 0.022108843537414963,
+      "rank": 5
+    }
+  ],
+  "retrieval_k": 5,
+  "prompt_text": "Passages:\n\n[Source 1] (guardian_report)\n* Football\n* Portsmouth\n* Arsenal\n* FA Cup 2003-04\n* match reports\n\n[Source 2] (bbc_report)\nArsenal moved to within two games of an unbeaten Premiership season as they were pushed to the limit by Portsmouth.\n\n[Source 3] (guardian_report)\nFor Arsène Wenger records are not ends in themselves, unless they guarantee trophies. They are mere markers along the season's road. And the road is hard - so many games, so much for Arsenal's manager to ponder.\n\n[Source 4] (wikipedia)\nThe **2003–04 FA Premier League** (known as the **FA Barclaycard Premiership**) was the 12th season of the Premier League. Arsenal were crowned champions ending the season without a single defeat – the first team ever to do so in a 38–game league season. Chelsea finished second to Arsenal.\n\n[Source 5] (guardian_report)\n* Football\n* Tottenham Hotspur\n* Arsenal\n* Premier League 2003-04\n* match reports\n\nQuestion: How many season tickets were sold for Arsenal's home matches during the 2003-04 season?",
+  "response_text": "The passages provided do not contain any information about season ticket sales for Arsenal's home matches during the 2003-04 season. I cannot answer this question based on the available sources.",
+  "model": "claude-sonnet-4-6",
+  "input_tokens": 406,
+  "output_tokens": 41,
+  "latency_ms": 1833.8756561279297,
+  "error": null
+}

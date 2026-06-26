@@ -14,6 +14,21 @@ This file is mine — every entry written in my own voice, not by AI. Though, I 
 
 # Decision log
 
+## 2026-06-26 — Generator model: claude-sonnet-4-6 (forced migration from retired Sonnet 4)
+
+**Context.** The project was originally built to generate with `claude-sonnet-4-20250514` (Claude Sonnet 4). When I ran trace generation, the API returned a 404 — that snapshot has been retired — so changing the model was forced, not optional. (My credits and API key were fine; only the model string was stale.)
+
+**Decision.** Use `claude-sonnet-4-6` (Claude Sonnet 4.6) as the v0 generator, called via the Anthropic API.
+
+**What I considered.**
+- A local Llama model. Rejected: I need a stronger model both for the generated traces and, later, for the LLM-as-judge. A local model would also bring hardware and infrastructure friction, and it would cost me the frontier-API signal this portfolio is meant to demonstrate.
+- A larger reasoning model (Opus). Rejected on cost and sufficiency: Sonnet 4.6 is more than enough for the tasks here, and Opus is considerably more expensive with no payoff I need at this stage.
+- Staying on Sonnet 4. Not possible — it is retired.
+
+**Why this one.** Sonnet 4.6 is sufficiently capable for both generation and judging in this project, and its API cost is low relative to Opus. It also keeps the system on a frontier API, which is part of the point of the portfolio.
+
+**What it enables or forecloses.** Sonnet 4.6 is a stronger model than the Sonnet 4 the project was originally built around, so v0 may fail less often than the playbook anticipated. That directly shapes the error analysis I am about to do — I may see fewer, or different, failure modes — and I will keep it in mind when reading the traces.
+
 ## 2026-05-24 — Chunking strategy for the three-source corpus
 
 **Context.** With the corpus scoped to Premier League only (revised 2026-05-23), each match now has material from three source types: StatsBomb event data, Wikipedia match articles, and BBC/Guardian reports. Before building the chunker, four decisions need to be locked: how to shape the StatsBomb layer, whether to re-clean BBC articles, what to do with Wikipedia tables, and what granularity to chunk the clean prose at.
